@@ -1,3 +1,20 @@
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 2376
+Filename: debs/全局水印Lite-RootHide.deb
+Size: 465540
+MD5sum: 441518bae2f9f726ca022933c014c58b
+SHA1: 40ee08c65878a95e9de4f800c02d8bfafe32eb57
+SHA256: 11e7c865d10991f04caba84f003a29768732916d120233130224c3de804d7de6
+
 Package: local.jibo.batteryicon
 Name: 季伯状态栏
 Version: 1.0.43
