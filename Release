@@ -1,0 +1,20 @@
+Origin: xiaohuoche1
+Label: xiaohuoche1
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: xiaohuoche1 APT Repository
+NotAutomatic: No
+Date: Fri, 11 Dec 2026 19:38:55 +0800
+
+MD5Sum:
+ 141b7bafdda0fbf3d70cfa35cd5a0b61 1724 Packages
+ b8dbc09fb688f70ed57f329fd598ef6d 1148 Packages.gz
+SHA1:
+ 886460cce34507e2f9aede25ac906a2d02632317 1724 Packages
+ 7eb386fdc136832694264e4efd70a4c700a4225c 1148 Packages.gz
+SHA256:
+ 9dee3a6a1110b46a23a6374fb99737f501348121376c8cbb0b1bdf42e65c0e45 1724 Packages
+ 5594443cefd058ea7d2eed15ee2a6d101dd84308890090efdfe4fc64df2c9b05 1148 Packages.gz
