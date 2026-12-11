@@ -7,7 +7,7 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: xiaohuoche1 APT Repository
 NotAutomatic: No
-Date: Fri, 11 Dec 2026 19:39:26 +0800
+Date: Fri, 11 Dec 2026 19:50:19 +0800
 
 MD5Sum:
  dd7bb635a8c246fa58431f0e1a5b3b97 3447 Packages
@@ -18,9 +18,3 @@ SHA1:
 SHA256:
  fb694402f6802dbcb70f31c629a851ce94a46935b072076dca5aca6c9b104390 3447 Packages
  e554f37ee491b13a02be91bf7835b1f2bfcdcf95038d275669536144d152bacb 1292 Packages.gz
-MD5Sum:
- 5361942f42b23693008793f252c74271 1541 Packages.bz2
-SHA1:
- 7b8f8900f7d4dabab87743760578d8f824291973 1541 Packages.bz2
-SHA256:
- 34c66fe06bd0f0150cf5398efcb3c838d115a8a26c0c7b627e89d09715450d7a 1541 Packages.bz2
