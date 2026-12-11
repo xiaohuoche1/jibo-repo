@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b0d0c">
+  <meta name="description" content="季伯源：插件与主题的 APT 仓库，支持一键添加至 Sileo、Zebra 和 Cydia。">
+  <title>季伯源 · Jibo Repo</title>
+  <link rel="icon" href="CydiaIcon.png"><link rel="apple-touch-icon" href="CydiaIcon.png">
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<div class="shell">
+  <header class="nav">
+    <a class="brand" href="./"><img src="CydiaIcon.png" width="36" height="36" alt=""><span data-repo-name>季伯源</span><span class="brand-tag">REPO</span></a>
+    <nav><a href="#packages">软件包</a><a href="guide.html">使用指南 <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span id="repo-status">正在加载源信息</span><span class="line"></span><span>JIBO REPOSITORY</span></div>
+        <h1>好用的插件，<br>放进<span class="highlight">一个源。</span></h1>
+        <p class="lead" id="repo-description">季伯的插件与主题仓库</p>
+        <p class="hero-note">复制地址，或选一个你喜欢的包管理器。<br>你的下一份桌面灵感，从这里开始。</p>
+        <div class="hero-links"><a href="#packages" class="text-link">浏览软件包 <span>↓</span></a><span>OPEN. SIMPLE. YOURS.</span></div>
+      </div>
+      <div class="source-card">
+        <div class="card-top"><span class="pill">APT REPOSITORY</span><span class="tiny-grid" aria-hidden="true">▦</span></div>
+        <div class="repo-identity"><img src="CydiaIcon.png" width="84" height="84" alt="季伯源图标"><div><h2 data-repo-name>季伯源</h2><p>JIBO / PERSONAL REPO</p></div></div>
+        <label class="field-label" for="source-url">源地址 <span id="address-hint">HTTPS ENDPOINT</span></label>
+        <div class="source-field"><input id="source-url" readonly value="正在读取…" aria-label="软件源地址"><button id="copy-source" type="button" aria-label="复制源地址" title="复制源地址">⧉</button></div>
+        <div class="card-rule"></div>
+        <p class="field-label">一键添加到</p>
+        <div class="manager-grid">
+          <a class="manager sileo" id="add-sileo" href="#" aria-disabled="true"><span class="manager-icon">S</span><strong>Sileo</strong><span>↗</span></a>
+          <a class="manager zebra" id="add-zebra" href="#" aria-disabled="true"><span class="manager-icon">Z</span><strong>Zebra</strong><span>↗</span></a>
+          <a class="manager cydia" id="add-cydia" href="#" aria-disabled="true"><span class="manager-icon">C</span><strong>Cydia</strong><span>↗</span></a>
+        </div>
+        <p class="source-disclaimer" id="source-disclaimer">请使用已安装包管理器的越狱设备打开。</p>
+      </div>
+    </section>
+    <section class="features" aria-label="仓库能力">
+      <div><span class="feature-no">01 /</span><h3>标准 APT 源</h3><p>完整索引与压缩文件，支持主流包管理器。</p></div>
+      <div><span class="feature-no">02 /</span><h3>推送即更新</h3><p>上传 deb 后，由 GitHub Actions 构建发布。</p></div>
+      <div><span class="feature-no">03 /</span><h3>保留真实架构</h3><p>读取软件包声明，不自动转换或重打包。</p></div>
+    </section>
+    <section class="packages-section" id="packages">
+      <div class="section-head"><div><div class="eyebrow small">THE COLLECTION</div><h2>软件包 <span id="package-count">—</span></h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索名称或包标识…" aria-label="搜索软件包"></label></div>
+      <div class="filter-row" role="group" aria-label="筛选架构"><button type="button" class="active" data-arch="">全部</button><button type="button" data-arch="iphoneos-arm64">Rootless</button><button type="button" data-arch="iphoneos-arm">Rootful</button><button type="button" data-arch="iphoneos-arm64e">RootHide</button><span>以 deb 声明的架构筛选</span></div>
+      <div id="package-list" class="package-grid"></div>
+      <div class="empty" id="empty-state" hidden><div class="empty-symbol">＋</div><h3>源已准备好，等待第一款插件。</h3><p>把 <code>.deb</code> 放进仓库的 <code>debs/</code> 目录，<br>构建发布后，就会显示在这里。</p><a href="guide.html">查看上传与发布指南 <span>↗</span></a></div>
+      <p class="error-banner" id="load-error" hidden></p>
+      <noscript><p class="error-banner">软件包列表需要 JavaScript。APT 索引仍可通过下方链接访问。</p></noscript>
+    </section>
+    <section class="trust-strip"><div><span class="status-dot"></span><span id="integrity-label">SHA-256 完整性校验</span></div><div class="index-links"><a href="Release">Release ↗</a><a href="Packages.gz">Packages.gz ↗</a><a href="repo-key.asc" id="public-key-link" hidden>公钥 ↗</a></div></section>
+  </main>
+  <footer><div><strong data-repo-name>季伯源</strong><span>少一点折腾，多一点好用。</span></div><p id="build-time">Built with GitHub Pages &amp; APT</p></footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

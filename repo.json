@@ -1,0 +1,11 @@
+{
+  "name": "季伯源",
+  "description": "季伯的插件与主题仓库",
+  "origin": "Jibo Repo",
+  "label": "季伯源",
+  "codename": "jibo",
+  "suite": "stable",
+  "url": "https://xiaohuoche1.github.io/jibo-repo/",
+  "architectures": ["iphoneos-arm", "iphoneos-arm64", "iphoneos-arm64e"],
+  "accent": "#9afa6d"
+}
