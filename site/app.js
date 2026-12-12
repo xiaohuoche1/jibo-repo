@@ -72,7 +72,7 @@ function renderDetail(packages) {
   const pkg = choices.find(p => p.architecture === params.get('arch') && p.version === params.get('version')) || choices[0];
   target.replaceChildren();
   if (!pkg) { target.append(node('h1', '', '未找到软件包'), node('p', '', '该软件包尚未上架，或已从仓库移除。')); return; }
-  document.title = `${pkg.name} · 季伯源`;
+  document.title = `${pkg.name} · 季伯`;
   const meta = node('div', 'detail-meta');
   meta.append(node('span', 'arch-badge', pkg.version), node('span', 'arch-badge', archName(pkg.architecture)), node('span', 'arch-badge', pkg.section));
   const download = node('a', 'download', `下载 deb · ${sizeLabel(pkg.size)}`);

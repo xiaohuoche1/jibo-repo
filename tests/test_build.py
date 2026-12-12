@@ -25,6 +25,7 @@ class RepositoryTests(unittest.TestCase):
         shutil.copytree(PROJECT / 'site', self.root / 'site')
         config = json.loads((PROJECT / 'repo.json').read_text(encoding='utf-8'))
         config['url'] = ''  # fixtures exercise an unconfigured local preview
+        config['hideDepictions'] = False  # also test the original link-enabled behavior
         (self.root / 'repo.json').write_text(json.dumps(config), encoding='utf-8')
         self.old_root = build.ROOT
         build.ROOT = self.root
@@ -34,14 +35,14 @@ class RepositoryTests(unittest.TestCase):
         build.ROOT = self.old_root
         self.temp.cleanup()
 
-    def fixture(self, filename='demo.deb', package='com.jibo.test', architecture='iphoneos-arm64', version='1.0'):
+    def fixture(self, filename='demo.deb', package='com.jibo.test', architecture='iphoneos-arm64', version='1.0', extra_fields=''):
         source = self.root / ('fixture-' + filename)
         (source / 'DEBIAN').mkdir(parents=True)
         (source / 'DEBIAN' / 'control').write_text(
             f'Package: {package}\nVersion: {version}\nArchitecture: {architecture}\n'
             'Maintainer: Repository Test <test@example.invalid>\nName: 测试插件\n'
             'Description: 测试软件包，不发布\n Extended description.\n .\n Second paragraph.\n'
-            'Section: Tweaks\nDepends: firmware (>= 15.0)\n', encoding='utf-8')
+            'Section: Tweaks\nDepends: firmware (>= 15.0)\n' + extra_fields, encoding='utf-8')
         script = source / 'DEBIAN' / 'postinst'
         script.write_text('#!/bin/sh\ntouch ' + str(self.root / 'EXECUTED') + '\n')
         script.chmod(0o755)
@@ -74,6 +75,53 @@ class RepositoryTests(unittest.TestCase):
         for pkg in data['packages']:
             self.assertIn('SHA256: ' + pkg['sha256'], text)
             self.assertEqual(hashlib.sha256((self.out / pkg['filename']).read_bytes()).hexdigest(), pkg['sha256'])
+
+    def test_hidden_depictions_not_generated(self):
+        package = self.fixture()
+        before = package.read_bytes()
+        config = json.loads((self.root / 'repo.json').read_text())
+        config['hideDepictions'] = True
+        (self.root / 'repo.json').write_text(json.dumps(config))
+        for base in ('', 'https://example.github.io/jibo-repo/'):
+            with self.subTest(base=base):
+                build.build(self.out, base)
+                verify.verify(self.out)
+                fields = build.read_control((self.out / 'Packages').read_text())
+                self.assertFalse(build.DEPICTION_FIELDS.intersection(k.lower() for k in fields))
+                self.assertEqual((self.out / 'debs' / package.name).read_bytes(), before)
+                self.assertEqual(fields['Description'].splitlines()[0], '测试软件包，不发布')
+                if base:
+                    self.assertIn('Icon', fields)
+
+    def test_hidden_depictions_strip_package_fields(self):
+        self.fixture(extra_fields='dEpIcTiOn: https://example.invalid/detail\n continuation\n'
+                     'SileoDepiction: https://example.invalid/native.json\n'
+                     'NativeDepiction: https://example.invalid/other.json\n')
+        config = json.loads((self.root / 'repo.json').read_text())
+        config['hideDepictions'] = True
+        (self.root / 'repo.json').write_text(json.dumps(config))
+        for base in ('', 'https://example.github.io/jibo-repo/'):
+            with self.subTest(base=base):
+                build.build(self.out, base)
+                text = (self.out / 'Packages').read_text()
+                self.assertNotIn('https://example.invalid', text)
+                self.assertNotIn(' continuation', text)
+                self.assertNotIn('depiction:', text.lower())
+
+    def test_visible_depictions_preserve_package_fields(self):
+        self.fixture(extra_fields='Depiction: https://example.invalid/detail\n'
+                     'SileoDepiction: https://example.invalid/native.json\n')
+        build.build(self.out, 'https://example.github.io/jibo-repo/')
+        text = (self.out / 'Packages').read_text()
+        self.assertIn('Depiction: https://example.invalid/detail\n', text)
+        self.assertIn('SileoDepiction: https://example.invalid/native.json\n', text)
+        self.assertNotIn('package.html?id=', text)
+
+    def test_depiction_setting_requires_boolean(self):
+        config = json.loads((self.root / 'repo.json').read_text())
+        config['hideDepictions'] = 'true'
+        with self.assertRaisesRegex(ValueError, 'hideDepictions'):
+            build.validate_config(config)
 
     def test_duplicate_identity_rejected(self):
         self.fixture('one.deb')

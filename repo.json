@@ -1,8 +1,9 @@
 {
-  "name": "季伯源",
+  "name": "季伯",
   "description": "季伯的插件与主题仓库",
-  "origin": "Jibo Repo",
-  "label": "季伯源",
+  "origin": "季伯",
+  "label": "季伯",
+  "hideDepictions": true,
   "codename": "jibo",
   "suite": "stable",
   "url": "https://xiaohuoche1.github.io/jibo-repo/",

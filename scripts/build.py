@@ -20,6 +20,7 @@ from urllib.parse import quote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 MAX_DEB = 95 * 1024 * 1024
 GENERATED = {'filename', 'size', 'md5sum', 'sha1', 'sha256', 'sha512'}
+DEPICTION_FIELDS = {'depiction', 'sileodepiction', 'nativedepiction'}
 ALLOWED_ARCH = {'iphoneos-arm', 'iphoneos-arm64', 'iphoneos-arm64e', 'all'}
 
 
@@ -87,6 +88,8 @@ def validate_config(config):
         value = config.get(key)
         if not isinstance(value, str) or not value or any(c in value for c in '\n\r\x00'):
             raise ValueError('Invalid repository config: ' + key)
+    if 'hideDepictions' in config and not isinstance(config['hideDepictions'], bool):
+        raise ValueError('Invalid repository config: hideDepictions')
     architectures = config.get('architectures', [])
     if not architectures or any(a not in ALLOWED_ARCH - {'all'} for a in architectures):
         raise ValueError('Invalid configured architectures')
@@ -151,8 +154,11 @@ def build(output, base_override=None):
         fields.update({'Filename': filename, 'Size': str(deb.stat().st_size),
                        'MD5sum': hashes['md5'], 'SHA1': hashes['sha1'],
                        'SHA256': hashes['sha256'], 'SHA512': hashes['sha512']})
-        if base:
+        if config.get('hideDepictions', False):
+            fields = {k: v for k, v in fields.items() if k.lower() not in DEPICTION_FIELDS}
+        elif base:
             fields.setdefault('Depiction', base + 'package.html?id=' + quote(fields['Package'], safe=''))
+        if base:
             fields.setdefault('Icon', base + 'CydiaIcon.png')
         paragraphs.append('\n'.join(k + ': ' + v for k, v in fields.items()))
         desc = fields['Description'].splitlines()

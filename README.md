@@ -1,4 +1,4 @@
-# 季伯源 · Jibo Repo
+# 季伯 · Jibo Repo
 
 基于 GitHub Pages 的平铺式 APT 越狱源。无前端依赖，Python 标准库生成索引，GitHub Actions 自动测试与发布。
 
@@ -49,7 +49,7 @@ deb https://xiaohuoche1.github.io/jibo-repo/ ./
 
 ## 修改源名称和图标
 
-- `repo.json`：名称、说明、APT Origin/Label 和架构配置。
+- `repo.json`：名称、说明、APT Origin/Label 和架构配置。`hideDepictions: true` 会从生成的 Packages 中移除 Depiction、SileoDepiction、NativeDepiction，不自动添加介绍页链接；不修改 deb、说明文字或网页，也不将公开仓库变为私密。
 - `site/CydiaIcon.png`：512×512 源图标。
 - `site/icon.svg`：图标矢量源文件。
 - `site/`：首页、使用指南、详情页样式与脚本。
