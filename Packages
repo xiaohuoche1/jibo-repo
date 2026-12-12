@@ -43,19 +43,3 @@ MD5sum: 18681505b695724f72ba51bd7111f9f7
 SHA1: 61cc4114e657b9b26ef32c9afce361c5af4cdcb0
 SHA256: c5fdedd8fab0cd128405327613cfaba4ca082a2a2d5fcf26067a7a55a3094ce9
 
-Package: com.wkk.glasssuitex
-Name: GlassSuiteX
-Description: cool
-Maintainer: wkk
-Author: wkk
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Architecture: iphoneos-arm64e
-Version: 1.1-0
-Installed-Size: 1992
-Filename: debs/com.wkk.glasssuitex_1.1-0_iphoneos-arm64e.deb
-Size: 404876
-MD5sum: a3672d3fbf19b46ed65f78fb1f257601
-SHA1: 94e93a98077b4d28e4e7fe2573651584e60521e1
-SHA256: 829d28e27a360022ec140c618e2d3d4d97b6e63a14029a3f5bffea0bafbcae76
-
