@@ -7,20 +7,20 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: xiaohuoche1 APT Repository
 NotAutomatic: No
-Date: Sun, 13 Dec 2026 04:25:54 +0800
+Date: Sun, 13 Dec 2026 04:27:44 +0800
 
 MD5Sum:
- d44c684dc49ac9e33f59adb8261a08a1 5132 Packages
- 7ff9dc2f6bcc9eec43db4f3450ade9dc 2820 Packages.gz
+ 03cb40e9e86119d94b3ed235067e1552 3409 Packages
+ 6fb14c65ce1be97c4b3a4c6aa24f077e 1993 Packages.gz
 SHA1:
- e4869526006806a482cb8f96dbc4ea398ae6c0e0 5132 Packages
- 63c0302ff77bd635af410786f2491902efd18055 2820 Packages.gz
+ ebdb767bb45984443a14f50e5ea1c2aea7aac52c 3409 Packages
+ 236a324f9a1917f61ea82e995aa6e7122586101d 1993 Packages.gz
 SHA256:
- cd5c278b0f6da24d824b9bd6fb0a0d056c46855964b6e20a2974cf92a7c57176 5132 Packages
- aaba1fe00a59341e7af0581d67b468eeddce92f562ab021e50d4fe24f7fb62fb 2820 Packages.gz
+ fe925fef5b5c7942876c04fc081bbfe6917275fe1fbcf0f2189591e6c55422a5 3409 Packages
+ 0aeedfcbe9e0769b50fcab37d7f433b7ca4da2576477ac91713cc7c9450959e3 1993 Packages.gz
 MD5Sum:
- f77767fa925bf5a47359c8075592208b 2780 Packages.bz2
+ 65cd239b796989f9460d8ed3452e8782 2007 Packages.bz2
 SHA1:
- f13d3ce41426efe531ae56b29faeb90a805f2f0c 2780 Packages.bz2
+ fcf31b4eb872e75ffff82e7670435ba549c311dd 2007 Packages.bz2
 SHA256:
- 8849fe0cf1a2c9cdfb9f3d417a6bec72f75e9cb111caae2f8953ef3b84fd220e 2780 Packages.bz2
+ 633bdc2d71405131d5dfd68fd3fda518cc13bd81016d990aa50326484974864b 2007 Packages.bz2
