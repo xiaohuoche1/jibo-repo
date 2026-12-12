@@ -16,6 +16,23 @@ SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
 SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
 
 Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 8032
+Filename: debs/季伯液态-2.0-测试-无根.deb
+Size: 3215518
+MD5sum: c0eff467ba099d9423efdeefd9a5db91
+SHA1: b774aaa2134723f6919b9f05aa11722cffcedc70
+SHA256: a7e81cf63591ead575d408d6fce3446ac8c2044f23ec56fa1cd93ef57c67e49e
+
+Package: com.jiboteng.jiboyetai
 Name: 季伯液态 ios 27(roothide)
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
  声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
@@ -32,6 +49,33 @@ Size: 3224452
 MD5sum: 23a0ca46020c2c3e46479672f2682525
 SHA1: a78ced0367aa14beea8dc566102ea635241a1035
 SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.8
+Installed-Size: 1628
+Filename: debs/时间卡片-2.3.8-测试-无根.deb
+Size: 315448
+MD5sum: 6ae13170836875462d1f033d20062544
+SHA1: 6adbcb3f421bb2419d90c30dc072b56ff0c12cc8
+SHA256: c01eb00b359d11573841a1e2b41e93b876cad6cf2a5641d71a7086ae70346639
 
 Package: com.jiboteng.weatherclock
 Name: 时间卡片(roothide)
