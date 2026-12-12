@@ -1,3 +1,20 @@
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 2392
+Filename: debs/全局水印Lite-RootLess.deb
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+
 Package: com.jiboteng.jiboyetai
 Name: 季伯液态 ios 27(roothide)
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
