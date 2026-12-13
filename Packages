@@ -148,3 +148,19 @@ MD5sum: 314f10066dbc98a220cf6b3b54ad6d7b
 SHA1: b142c51f3716766df339cd05f9edce910b9b2088
 SHA256: e1953d77ad269fc044684ea38900b5b00464c0cbd4866bd2349591df19fc7ca0
 
+Package: xiaocai.luping.roothide
+Name: 花瓣录屏-自定义
+Description: 基于花瓣录屏 增加设置项 可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
+Maintainer: 小菜
+Author: 小菜
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Installed-Size: 744
+Filename: debs/录屏花瓣自定义版arm64e.deb
+Size: 489638
+MD5sum: 8bdb635b6800898025632118282ea925
+SHA1: 147e5397c1eefb5440432a557aaee09ac48ec717
+SHA256: 2cbcae030b40ee21fe9742b6d934d84868f11319b5d65deda1983b2890eefe6f
+
