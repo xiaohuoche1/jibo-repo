@@ -127,7 +127,7 @@ SHA256: e1953d77ad269fc044684ea38900b5b00464c0cbd4866bd2349591df19fc7ca0
 
 Package: xiaocai.luping.roothide
 Name: Pulse-roothide
-Description: 基于花瓣录屏 增加设置项 可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
+Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
 Maintainer: 小菜
 Author: 小菜
 Section: Tweaks
@@ -136,8 +136,8 @@ Architecture: iphoneos-arm64e
 Version: 1.0.8
 Installed-Size: 744
 Filename: debs/录屏花瓣自定义版arm64e.deb
-Size: 489664
-MD5sum: 0dd07d49fda8e22988089cd800b10fe0
-SHA1: 420c01f28bdd49732dfe04b44aef0867d8024b5f
-SHA256: cdf93a7f006fafc1f0bc11856180569fb32e1cac68753924e542102982f9be79
+Size: 489636
+MD5sum: e316988ba5cd9ab17390e43e6b8e4139
+SHA1: 349f035383926e34ac38be0d66630a6755cddfdd
+SHA256: 53bdfac9e7d56baebabd16d9aa11bb905b201fd6233f683ea5bfdbb9628f6175
 
