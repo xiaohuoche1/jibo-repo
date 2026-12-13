@@ -52,6 +52,60 @@ MD5sum: 5a42bdc23913eb8c6aefa0b99e775dc4
 SHA1: 47aedd56f8e3a89cee39f01e9e3b80811275b720
 SHA256: fc3721e5c61d1462768f8bbd2c99575f34f7a9165b66bccce6c0a37fd8b68ef6
 
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.14
+Installed-Size: 1852
+Filename: debs/WeatherClock-2.3.14-test-rootless.deb
+Size: 355144
+MD5sum: 4cd3b5a92e42e26bedce55c4db99ed08
+SHA1: cc5e71e549fa88d974a4ee31d62a83ddc20cc2b0
+SHA256: ed781bd470d7c72901d71c4c711d8eb89b0f18cb280a8e3556ae8f94acd6726e
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.14
+Installed-Size: 1852
+Filename: debs/WeatherClock-2.3.14-test-roothide.deb
+Size: 356252
+MD5sum: b33e8c88a9160f96565292893043e7e0
+SHA1: e1195b1778a5f438e724c7cf4ed44daad7ebb25f
+SHA256: 1df2559cdd7eaa45dd8171ca9c0ab8abb29467b5c5eed71ded12cf8a13dd5c6c
+
 Package: xiaocai.luping.roothide
 Name: Pulse-roothide
 Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
