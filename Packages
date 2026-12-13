@@ -25,24 +25,6 @@ Author: 季伯腾
 Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
 Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、长按自定义修改插件名称和图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Architecture: iphoneos-arm64
-Version: 2.0.1
-Installed-Size: 464
-Filename: debs/JiboOrganizer_2.0.1_rootless.deb
-Size: 82832
-MD5sum: e3c5f5885e2769e1c75cdcd4bd106c32
-SHA1: fb351bd5b192d09dd90572ce032a7c3e44641c12
-SHA256: 46cb7cfd740f7fdebeba8caae23f2c478795fa5a5d36af7e1ecc6c6ef02f50fe
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、长按自定义修改插件名称和图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Architecture: iphoneos-arm64e
 Version: 2.0.1
 Installed-Size: 464
