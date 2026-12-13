@@ -79,6 +79,52 @@ MD5sum: 18681505b695724f72ba51bd7111f9f7
 SHA1: 61cc4114e657b9b26ef32c9afce361c5af4cdcb0
 SHA256: c5fdedd8fab0cd128405327613cfaba4ca082a2a2d5fcf26067a7a55a3094ce9
 
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.47
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64
+Filename: debs/JiboStatusBar-1.0.47-test-rootless.deb
+Size: 2450958
+MD5sum: dd66e188fd3ea8d002e4a6c33a4b631f
+SHA1: 27feeb8795d844f92b2c0bc176673a5d8c8514df
+SHA256: dbb5ec9d642932c9f2cf129238aa9d630fc50f2a566cfe105abf15ae350a6a57
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.47
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Filename: debs/JiboStatusBar-1.0.47-test-roothide.deb
+Size: 2451066
+MD5sum: 1867f0a3c6349b08bdee9ec45f4149bf
+SHA1: 5b12f9da21dab9fa250ff25936f509f14527f4b3
+SHA256: 727f03e2672912d5a2e6170c2cd4fa9170a4ea6fef23012df5d468c94e503251
+
 Package: xiaocai.luping.roothide
 Name: Pulse-roothide
 Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
