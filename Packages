@@ -52,6 +52,42 @@ MD5sum: 0843034e17160ad4b6d65a4c0ca73f79
 SHA1: 1956c3426060184b47e0213410433dd494aa31ef
 SHA256: 4896a11b94f7f5ff969451b98a2bdf48114531c6072df0ec310be3926567ccb3
 
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Architecture: iphoneos-arm64
+Version: 2.0.2
+Installed-Size: 560
+Filename: debs/JiboOrganizer_2.0.2_rootless.deb
+Size: 98448
+MD5sum: 21e8d8cbdc4b63953815cea52e670c06
+SHA1: 64631c37c9f9de7fe50c7021b89e3f9c3f8d8837
+SHA256: 2e5494bc7cfad33fae707926f4f7cd8fd5bf0870533fd3865ba8210b70bf5852
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Architecture: iphoneos-arm64e
+Version: 2.0.2
+Installed-Size: 560
+Filename: debs/JiboOrganizer_2.0.2_roothide.deb
+Size: 97798
+MD5sum: 5a42bdc23913eb8c6aefa0b99e775dc4
+SHA1: 47aedd56f8e3a89cee39f01e9e3b80811275b720
+SHA256: fc3721e5c61d1462768f8bbd2c99575f34f7a9165b66bccce6c0a37fd8b68ef6
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片(roothide)
 Section: 越狱插件
