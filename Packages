@@ -135,7 +135,7 @@ Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), mobilesubstrate
 Architecture: iphoneos-arm64e
 Version: 1.0.8
 Installed-Size: 744
-Filename: debs/录屏花瓣自定义版arm64e.deb
+Filename: debs/xiaocai.luping.roothide_1.0.8_iphoneos-arm64e.deb
 Size: 489636
 MD5sum: e316988ba5cd9ab17390e43e6b8e4139
 SHA1: 349f035383926e34ac38be0d66630a6755cddfdd
