@@ -29,10 +29,10 @@ Architecture: iphoneos-arm64
 Version: 2.0.3
 Installed-Size: 576
 Filename: debs/JiboOrganizer_2.0.3_rootless.deb
-Size: 100514
-MD5sum: 4f70e2250a249c8c9c66af8e86a7bc52
-SHA1: 2eb30b5a73632496a3c1d39600a46b3433a87dc0
-SHA256: 3b8b52be65ba591b32f27a3a83f8bf04289ef7df9e7574d6b4b62bb8875344cb
+Size: 101002
+MD5sum: df10ad65676a111f02bb08e0a7bda3f2
+SHA1: 30909ac62a4dbca7520dc02c3edcba9413118224
+SHA256: 1d9a49ced7443435de8912bf9c8fc4d38ffa743cdda710a7006658c31bef807c
 
 Package: com.jiboteng.prefsorganizer
 Name: 季伯归类
@@ -47,10 +47,10 @@ Architecture: iphoneos-arm64e
 Version: 2.0.3
 Installed-Size: 576
 Filename: debs/JiboOrganizer_2.0.3_roothide.deb
-Size: 100848
-MD5sum: 744fc0b4fdc052f0ce1c5c5fd13966cb
-SHA1: 1a63e20543693494b51fdd8a694f626b5ba8903c
-SHA256: 43ca22676884768b2e07bf3352c135a774162a500da314ea972eaeba37331db4
+Size: 100932
+MD5sum: 96c422465a3bc61dc2cd3b6c8d093e4a
+SHA1: c64304752d4f34f28c0f3c1aabcfe5cb6a86a3cd
+SHA256: 87a2dfce665a4029174cd9ffac088f125c17d20ea737343e84250e2fff66321d
 
 Package: com.jiboteng.screenshot
 Name: 季伯截图
