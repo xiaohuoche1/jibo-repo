@@ -120,6 +120,38 @@ MD5sum: 2b2b4adf1b2dfd148af4adae4ad285e8
 SHA1: 782c269d5b11e471dd2761a8414c1c2eec7314f7
 SHA256: 241d69205a2d300f27f4cf1525352d119553a17e3d78c2fa746d0db370542a5f
 
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。适用系统：iOS 15.0–17.3.1。
+Filename: debs/JiboShot_1.0.1_rootless.deb
+Size: 72332
+MD5sum: 60147dd1b23fc2e0b160ac26ea70f856
+SHA1: 9f6b27ea7ee59e036bf50d42102364f4102fdb15
+SHA256: e2b3424d067ec9790bef97fcf9d5daac662db21a804f13fba716000eebc90975
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。适用系统：iOS 15.0–17.3.1。
+Filename: debs/JiboShot_1.0.1_roothide.deb
+Size: 72320
+MD5sum: 9f7b564664c2b29cc206bb6397ed8d77
+SHA1: b11c49e6726623e6eaff32ccd64898c3334ad288
+SHA256: 7996e5dcde81eb6130ea60252792316bcc6fa2895b443f85f6096cd6f9d8ce50
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
