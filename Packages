@@ -88,6 +88,38 @@ MD5sum: 744fc0b4fdc052f0ce1c5c5fd13966cb
 SHA1: 1a63e20543693494b51fdd8a694f626b5ba8903c
 SHA256: 43ca22676884768b2e07bf3352c135a774162a500da314ea972eaeba37331db4
 
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/JiboShotPrefs.bundle/PackageIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。
+Filename: debs/JiboShot_1.0.0_rootless.deb
+Size: 72332
+MD5sum: 65782cde841a3c570aa7b5afd3673247
+SHA1: f7b35179fa3929155cb60d3c63204ba2cf8b7357
+SHA256: 61dbd8ae08c630afb9aff59377673a4e39145ada097c3da75476083dca80e14a
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/JiboShotPrefs.bundle/PackageIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
+Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。
+Filename: debs/JiboShot_1.0.0_roothide.deb
+Size: 72316
+MD5sum: 2b2b4adf1b2dfd148af4adae4ad285e8
+SHA1: 782c269d5b11e471dd2761a8414c1c2eec7314f7
+SHA256: 241d69205a2d300f27f4cf1525352d119553a17e3d78c2fa746d0db370542a5f
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
