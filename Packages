@@ -23,42 +23,6 @@ Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmwa
 Maintainer: 季伯腾
 Author: 季伯腾
 Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Architecture: iphoneos-arm64
-Version: 2.0.2
-Installed-Size: 560
-Filename: debs/JiboOrganizer_2.0.2_rootless.deb
-Size: 98448
-MD5sum: 21e8d8cbdc4b63953815cea52e670c06
-SHA1: 64631c37c9f9de7fe50c7021b89e3f9c3f8d8837
-SHA256: 2e5494bc7cfad33fae707926f4f7cd8fd5bf0870533fd3865ba8210b70bf5852
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页顶部的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Architecture: iphoneos-arm64e
-Version: 2.0.2
-Installed-Size: 560
-Filename: debs/JiboOrganizer_2.0.2_roothide.deb
-Size: 97798
-MD5sum: 5a42bdc23913eb8c6aefa0b99e775dc4
-SHA1: 47aedd56f8e3a89cee39f01e9e3b80811275b720
-SHA256: fc3721e5c61d1462768f8bbd2c99575f34f7a9165b66bccce6c0a37fd8b68ef6
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
 Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Architecture: iphoneos-arm64
@@ -103,22 +67,6 @@ Size: 72332
 MD5sum: 65782cde841a3c570aa7b5afd3673247
 SHA1: f7b35179fa3929155cb60d3c63204ba2cf8b7357
 SHA256: 61dbd8ae08c630afb9aff59377673a4e39145ada097c3da75476083dca80e14a
-
-Package: com.jiboteng.screenshot
-Name: 季伯截图
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Author: 季伯腾
-Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
-Section: Tweaks
-Icon: file:///Library/PreferenceBundles/JiboShotPrefs.bundle/PackageIcon.png
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
-Description: 三指下滑调用系统截图，支持自定义手指数、方向和触发距离。
-Filename: debs/JiboShot_1.0.0_roothide.deb
-Size: 72316
-MD5sum: 2b2b4adf1b2dfd148af4adae4ad285e8
-SHA1: 782c269d5b11e471dd2761a8414c1c2eec7314f7
-SHA256: 241d69205a2d300f27f4cf1525352d119553a17e3d78c2fa746d0db370542a5f
 
 Package: com.jiboteng.screenshot
 Name: 季伯截图
