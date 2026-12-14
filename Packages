@@ -52,6 +52,42 @@ MD5sum: e5052e43151c4b31d30c01db6a4e7f66
 SHA1: b5c8411b7019c8e5e3639ba1a920f342844373ba
 SHA256: 25a9e6386146323b296203c822a84e2c18df76658f29863c6a7bc813fe61331f
 
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Architecture: iphoneos-arm64
+Version: 2.0.5
+Installed-Size: 628
+Filename: debs/JiboOrganizer_2.0.5_rootless.deb
+Size: 272008
+MD5sum: 845b733f2862acf7b65ba2c71c4e81a0
+SHA1: e7dea7702f612b05171cd9e36e7ac2c1f35a036b
+SHA256: b2e92555f011bcfcfb1b86b0d5dc8710054e02effd4c10376d00ef7cf181bd41
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Architecture: iphoneos-arm64e
+Version: 2.0.5
+Installed-Size: 628
+Filename: debs/JiboOrganizer_2.0.5_roothide.deb
+Size: 272152
+MD5sum: d8662b9a2f9d6965088d47d24e491f40
+SHA1: a6b989dd92483cc9f874f4da05cbd4afafa5a29d
+SHA256: 802ccbc8d2169ae09c1d37f52180ea08edc6959e4aff3da29960ce53a8e1c1d2
+
 Package: com.jiboteng.screenshot
 Name: 季伯截图
 Version: 1.0.6
