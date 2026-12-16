@@ -16,6 +16,44 @@ MD5sum: 23a0ca46020c2c3e46479672f2682525
 SHA1: a78ced0367aa14beea8dc566102ea635241a1035
 SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
 
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: debs/LockClear_1.1.0-beta2_rootless.deb
+Size: 1106834
+MD5sum: a83bc24260382aec8b51b1531a660c0a
+SHA1: bd08de798c55bca9fa38d6822c6cfb19bb8f8be5
+SHA256: 8304b2c39cd47c70ab8d19f55ca729c34b4384251c1d585b77d47c54799d21ac
+
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64e
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: debs/LockClear_1.1.0-beta2_roothide.deb
+Size: 1106714
+MD5sum: 97a2295c5ac52a52f4e29197e9e0f4c6
+SHA1: cf01c44ac04c067e028ae7d3b13fa6a22d737da2
+SHA256: a8b7f9b36d1ae8612c85803e1f68ae09e959eb81839562fe69abe5ee781057c3
+
 Package: com.jiboteng.prefsorganizer
 Name: 季伯归类
 Section: Tweaks
