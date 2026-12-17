@@ -110,6 +110,44 @@ MD5sum: 005446302a8f92f927c9c515e2a7efd7
 SHA1: cf209912cff9c960d90c8a06417f36998a5b520e
 SHA256: d113ad83d6a3f209d7ca2a7db5b113dc57eb4b835cb70989afcd171bd6acff3a
 
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Architecture: iphoneos-arm64
+Version: 2.0.8
+Installed-Size: 796
+Filename: debs/JiboOrganizer_2.0.8_rootless.deb
+Size: 220428
+MD5sum: 0c67f93ac461d32d8a7c20e230020610
+SHA1: ef95a215f4452a403386546dc6b0a1f9cca03640
+SHA256: 9c367d82edbb9b71aa5ca15d50da619340f8c45943cafb25a58d7418b66d3bcb
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Architecture: iphoneos-arm64e
+Version: 2.0.8
+Installed-Size: 796
+Filename: debs/JiboOrganizer_2.0.8_roothide.deb
+Size: 220446
+MD5sum: be10cb727b1f3744a35269ba7e8be0cb
+SHA1: ef41b31c202023c57cf0131ebb8d59c83200f753
+SHA256: 8d7ed62158fc4824d7fcbc0cdf73b43037f8946c236f48373929a2b7865d3cec
+
 Package: com.jiboteng.screenshot
 Name: 季伯截图
 Version: 1.0.7
