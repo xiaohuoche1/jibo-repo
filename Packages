@@ -218,6 +218,40 @@ MD5sum: 8d1e8084695ec7b4080ea237bbabbbc7
 SHA1: a30b739d27493d87380456edd2c93ed090a9eda2
 SHA256: daae30fa3ba053e46e73e7f250fbf6cf6108a81930cc36b41ab3080a61ff2371
 
+Package: com.jiboteng.sileotranslate
+Name: 季伯 sileo 翻译
+Section: Tweaks
+Maintainer: 季伯腾
+Author: 季伯腾
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Architecture: iphoneos-arm64
+Version: 0.1.0-beta3
+Installed-Size: 556
+Filename: debs/JiboSileoTranslate_0.1.0-beta3_rootless.deb
+Size: 101274
+MD5sum: 16c7113cb2400d76d80df1be69aac091
+SHA1: 487c1b936c79e9e888eb1674227d59f10b2c236e
+SHA256: c5f89dd6a1000ceb73b9ec302959e7eec5a11cfe7b5e26067c882de3d39c713f
+
+Package: com.jiboteng.sileotranslate
+Name: 季伯 sileo 翻译
+Section: Tweaks
+Maintainer: 季伯腾
+Author: 季伯腾
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Architecture: iphoneos-arm64e
+Version: 0.1.0-beta3
+Installed-Size: 556
+Filename: debs/JiboSileoTranslate_0.1.0-beta3_roothide.deb
+Size: 101174
+MD5sum: 944546ea3537a5ee59d3b19113ea63a4
+SHA1: 34c5bc303ba15d919715d4ddfe6c8e6aad614839
+SHA256: e726fa9d39c8c5ee12b82eb78de50a975ef29b6b21c53add6168b1e76eb91c4f
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
