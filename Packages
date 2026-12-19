@@ -252,66 +252,6 @@ MD5sum: 944546ea3537a5ee59d3b19113ea63a4
 SHA1: 34c5bc303ba15d919715d4ddfe6c8e6aad614839
 SHA256: e726fa9d39c8c5ee12b82eb78de50a975ef29b6b21c53add6168b1e76eb91c4f
 
-Package: com.jiboteng.split
-Name: 季伯分屏
-Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。
- 上下分屏：两个应用各占一半，各自独立操作。拖中间药丸调比例，
- 双击回对半，拖到最上或最下即退出那一侧。
- 悬浮小窗：任意应用做成可拖动小窗浮在桌面，右下角缩放，
- 贴边自动收成半隐藏的方块按钮，点一下还原；窗上横幅可随时换应用。
- 全屏打开：面板里选一个应用，跳过窗口直接整屏拉起。
- 关窗不杀进程：点「关闭」只收窗口，应用继续在后台跑；
- 顶栏「结束」一次收掉所有由插件拉起的进程。
- 选应用面板：底部卡片，常用 / 工作 / 生活 / 全部 四页，长按 ★ 换分类；
- 支持中文名、全拼、拼音首字母搜索，点一下选中、再点一下取消。
- 呼出方式：屏幕边缘短柄向内轻扫或轻点即出面板，长按可左右换边、
- 上下拖动调位置；分屏时底部小白条上滑立即退出。
- 强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
- 不再把桌面带崩。
- 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
-Architecture: iphoneos-arm64
-Version: 0.7.8
-Installed-Size: 1204
-Filename: debs/JiboSplit-0.7.8-test-rootless.deb
-Size: 419760
-MD5sum: 85787a3cc21b8ae070fc866012de184d
-SHA1: fec062c79adf77cc1aa64e72a189710a750314a0
-SHA256: 4cc1112570db8d7448a7a0bd35e5cfc1eb747ef96e7d88e69c73c9050d127809
-
-Package: com.jiboteng.split
-Name: 季伯分屏
-Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。
- 上下分屏：两个应用各占一半，各自独立操作。拖中间药丸调比例，
- 双击回对半，拖到最上或最下即退出那一侧。
- 悬浮小窗：任意应用做成可拖动小窗浮在桌面，右下角缩放，
- 贴边自动收成半隐藏的方块按钮，点一下还原；窗上横幅可随时换应用。
- 全屏打开：面板里选一个应用，跳过窗口直接整屏拉起。
- 关窗不杀进程：点「关闭」只收窗口，应用继续在后台跑；
- 顶栏「结束」一次收掉所有由插件拉起的进程。
- 选应用面板：底部卡片，常用 / 工作 / 生活 / 全部 四页，长按 ★ 换分类；
- 支持中文名、全拼、拼音首字母搜索，点一下选中、再点一下取消。
- 呼出方式：屏幕边缘短柄向内轻扫或轻点即出面板，长按可左右换边、
- 上下拖动调位置；分屏时底部小白条上滑立即退出。
- 强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
- 不再把桌面带崩。
- 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
-Architecture: iphoneos-arm64e
-Version: 0.7.8
-Installed-Size: 1204
-Filename: debs/JiboSplit-0.7.8-test-roothide.deb
-Size: 419720
-MD5sum: 76fb3ab9a16328f54dda7d7a06bec547
-SHA1: b3fe1377ddd2b446958c52bdd035099bffeee494
-SHA256: 992f1f65cedad5a9df2a173e1cb5610cf373d8438af0427de56e4c0bd26efdb4
-
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
@@ -365,6 +305,54 @@ Size: 358344
 MD5sum: 3789f52d116befabfef387bea56cdfa7
 SHA1: 4af365e2ec499c6283e289ebf29ca60501a4c9fd
 SHA256: 9f1c30d2eca73476570161ecb819184277331ef3208d8ed66b84b8591877198e
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64
+Version: 2.4.0
+Installed-Size: 2024
+Filename: debs/WeatherClock-2.4.0-test-rootless.deb
+Size: 315900
+MD5sum: c63560d39ca6f7a30a4e6919dd79eb26
+SHA1: 561da7739832bbf09e77fc8ffe4d9d9f6cdd15ab
+SHA256: f74642df0115dcc6ff7fdf8168b73c6776298bae28a81199c209e2dc301f8def
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64e
+Version: 2.4.0
+Installed-Size: 2024
+Filename: debs/WeatherClock-2.4.0-test-roothide.deb
+Size: 318916
+MD5sum: 61422d8f9374f29d5571ccb9c65c9c3a
+SHA1: 212ce6866c8d9099b61ac943406908417cc3b8fa
+SHA256: 9496ada4871dfdf31940f06aee6033b67b212575abb4f538ba74ed540e656f73
 
 Package: local.jibo.fengniao.overspeed
 Name: 蜂鸟超速屏蔽
