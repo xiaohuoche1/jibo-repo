@@ -63,100 +63,6 @@ Author: 季伯腾
 Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
 Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Architecture: iphoneos-arm64e
-Version: 2.0.5
-Installed-Size: 628
-Filename: debs/JiboOrganizer_2.0.5_roothide.deb
-Size: 272152
-MD5sum: d8662b9a2f9d6965088d47d24e491f40
-SHA1: a6b989dd92483cc9f874f4da05cbd4afafa5a29d
-SHA256: 802ccbc8d2169ae09c1d37f52180ea08edc6959e4aff3da29960ce53a8e1c1d2
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
-Architecture: iphoneos-arm64
-Version: 2.0.6
-Installed-Size: 728
-Filename: debs/JiboOrganizer_2.0.6_rootless.deb
-Size: 426072
-MD5sum: 6b27e0c1648c0d968558de8d4cbae346
-SHA1: 5a81870ec684ada53e84a10da9133fabf458ea67
-SHA256: 69160e5f52272b27f104a374cb9fde4c99a8999100fbf4225e263f4505285250
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
-Architecture: iphoneos-arm64e
-Version: 2.0.6
-Installed-Size: 728
-Filename: debs/JiboOrganizer_2.0.6_roothide.deb
-Size: 425744
-MD5sum: 005446302a8f92f927c9c515e2a7efd7
-SHA1: cf209912cff9c960d90c8a06417f36998a5b520e
-SHA256: d113ad83d6a3f209d7ca2a7db5b113dc57eb4b835cb70989afcd171bd6acff3a
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
-Architecture: iphoneos-arm64
-Version: 2.0.8
-Installed-Size: 796
-Filename: debs/JiboOrganizer_2.0.8_rootless.deb
-Size: 220428
-MD5sum: 0c67f93ac461d32d8a7c20e230020610
-SHA1: ef95a215f4452a403386546dc6b0a1f9cca03640
-SHA256: 9c367d82edbb9b71aa5ca15d50da619340f8c45943cafb25a58d7418b66d3bcb
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
-Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
-Architecture: iphoneos-arm64e
-Version: 2.0.8
-Installed-Size: 796
-Filename: debs/JiboOrganizer_2.0.8_roothide.deb
-Size: 220446
-MD5sum: be10cb727b1f3744a35269ba7e8be0cb
-SHA1: ef41b31c202023c57cf0131ebb8d59c83200f753
-SHA256: 8d7ed62158fc4824d7fcbc0cdf73b43037f8946c236f48373929a2b7865d3cec
-
-Package: com.jiboteng.prefsorganizer
-Name: 季伯归类
-Section: Tweaks
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
-Maintainer: 季伯腾
-Author: 季伯腾
-Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
-Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
-Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Architecture: iphoneos-arm64
 Version: 2.0.9
@@ -283,33 +189,6 @@ Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
-Maintainer: 季伯腾
-Author: 季伯腾
-Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
-  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
-  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
-  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
-  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
-  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
-  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
-  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
-  触发热区可在设置中微调位置尺寸，带红色预览。
-  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
-Architecture: iphoneos-arm64e
-Version: 2.3.17
-Installed-Size: 1852
-Filename: debs/WeatherClock-2.3.17-test-roothide.deb
-Size: 358344
-MD5sum: 3789f52d116befabfef387bea56cdfa7
-SHA1: 4af365e2ec499c6283e289ebf29ca60501a4c9fd
-SHA256: 9f1c30d2eca73476570161ecb819184277331ef3208d8ed66b84b8591877198e
-
-Package: com.jiboteng.weatherclock
-Name: 时间卡片
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
 Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 Maintainer: 季伯腾
@@ -353,40 +232,6 @@ Size: 318916
 MD5sum: 61422d8f9374f29d5571ccb9c65c9c3a
 SHA1: 212ce6866c8d9099b61ac943406908417cc3b8fa
 SHA256: 9496ada4871dfdf31940f06aee6033b67b212575abb4f538ba74ed540e656f73
-
-Package: local.jibo.fengniao.overspeed
-Name: 蜂鸟超速屏蔽
-Description: 屏蔽蜂鸟众包（饿了么骑手端）的 GPS 超速判定与上报。三层拦截：定位速度归零 / 判定信号断开 / 上报请求拦截。iOS 15.0–17.3.1，rootless / roothide 双引擎。
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
-Conflicts: local.jibo.fengniao.overspeed.rootless, local.jibo.fengniao.overspeed.roothide
-Architecture: iphoneos-arm64
-Version: 0.1.3
-Installed-Size: 424
-Filename: debs/Jibofengniao-0.1.3-test-rootless.deb
-Size: 105426
-MD5sum: 5a1de0e7ae39ac7e7b92207a763a327e
-SHA1: 792ff15fcfe780c6ae678b4a46e220ff902b2972
-SHA256: 9de2702513c46380f75780bb9e6d79085c72571b52574000a2d68a512006876c
-
-Package: local.jibo.fengniao.overspeed
-Name: 蜂鸟超速屏蔽
-Description: 屏蔽蜂鸟众包（饿了么骑手端）的 GPS 超速判定与上报。三层拦截：定位速度归零 / 判定信号断开 / 上报请求拦截。iOS 15.0–17.3.1，rootless / roothide 双引擎。
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
-Conflicts: local.jibo.fengniao.overspeed.rootless, local.jibo.fengniao.overspeed.roothide
-Architecture: iphoneos-arm64e
-Version: 0.1.3
-Installed-Size: 424
-Filename: debs/Jibofengniao-0.1.3-test-roothide.deb
-Size: 105380
-MD5sum: 712a36aa81b4a179bc2bdb65b892a3c2
-SHA1: ea5d88e331f5eaf52f50b77c22098f0a94740228
-SHA256: 2a86f03a2ffbdb4d83b3a199e2dddc13512c74041c673122e193b9924d454854
 
 Package: local.jibo.sensor
 Name: 季伯传感器
