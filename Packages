@@ -306,6 +306,40 @@ MD5sum: 3789f52d116befabfef387bea56cdfa7
 SHA1: 4af365e2ec499c6283e289ebf29ca60501a4c9fd
 SHA256: 9f1c30d2eca73476570161ecb819184277331ef3208d8ed66b84b8591877198e
 
+Package: local.jibo.fengniao.overspeed
+Name: 蜂鸟超速屏蔽
+Description: 屏蔽蜂鸟众包（饿了么骑手端）的 GPS 超速判定与上报。三层拦截：定位速度归零 / 判定信号断开 / 上报请求拦截。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.fengniao.overspeed.rootless, local.jibo.fengniao.overspeed.roothide
+Architecture: iphoneos-arm64
+Version: 0.1.3
+Installed-Size: 424
+Filename: debs/Jibofengniao-0.1.3-test-rootless.deb
+Size: 105426
+MD5sum: 5a1de0e7ae39ac7e7b92207a763a327e
+SHA1: 792ff15fcfe780c6ae678b4a46e220ff902b2972
+SHA256: 9de2702513c46380f75780bb9e6d79085c72571b52574000a2d68a512006876c
+
+Package: local.jibo.fengniao.overspeed
+Name: 蜂鸟超速屏蔽
+Description: 屏蔽蜂鸟众包（饿了么骑手端）的 GPS 超速判定与上报。三层拦截：定位速度归零 / 判定信号断开 / 上报请求拦截。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.fengniao.overspeed.rootless, local.jibo.fengniao.overspeed.roothide
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Installed-Size: 424
+Filename: debs/Jibofengniao-0.1.3-test-roothide.deb
+Size: 105380
+MD5sum: 712a36aa81b4a179bc2bdb65b892a3c2
+SHA1: ea5d88e331f5eaf52f50b77c22098f0a94740228
+SHA256: 2a86f03a2ffbdb4d83b3a199e2dddc13512c74041c673122e193b9924d454854
+
 Package: local.jibo.sensor
 Name: 季伯传感器
 Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
