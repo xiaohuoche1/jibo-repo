@@ -306,6 +306,40 @@ MD5sum: 3789f52d116befabfef387bea56cdfa7
 SHA1: 4af365e2ec499c6283e289ebf29ca60501a4c9fd
 SHA256: 9f1c30d2eca73476570161ecb819184277331ef3208d8ed66b84b8591877198e
 
+Package: local.jibo.sensor
+Name: 季伯传感器
+Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.sensor.rootless, local.jibo.sensor.roothide
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 244
+Filename: debs/JiboSensor_0.1.0_rootless.deb
+Size: 24838
+MD5sum: 8f62d6713ad0cebbb87791835aedb3e3
+SHA1: 73771d5a5efc0e01c2d50f5d841309fa675b0787
+SHA256: 9244cf4a9527bc3640ed370bc7305272555eb0fece7ddd50affecc5707d2a86e
+
+Package: local.jibo.sensor
+Name: 季伯传感器
+Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.sensor.rootless, local.jibo.sensor.roothide
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Installed-Size: 244
+Filename: debs/JiboSensor_0.1.0_roothide.deb
+Size: 24390
+MD5sum: 1bedc6102158019fb0976fbd2d401e72
+SHA1: 7f692ea4ba4644efa1ad0bcbf7a3904e83e81adc
+SHA256: c31e3400ae57074c5a38d50330995352e003be7586a7f6e751852c35ebb21883
+
 Package: xiaocai.luping.roothide
 Name: Pulse-roothide
 Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
