@@ -10,3 +10,14 @@ __pycache__/
 *.pfx
 *private*.asc
 *.log
+
+# 索引由 CI 生成到 public/，不要提交到仓库根目录
+/Packages
+/Packages.gz
+/Packages.bz2
+/Packages.xz
+/Release
+/InRelease
+/Release.gpg
+/repo-data.json
+/.nojekyll
