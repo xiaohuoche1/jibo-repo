@@ -38,6 +38,54 @@ MD5sum: a64d06eb42be7738c913f06a0ee0ddb5
 SHA1: 5e49d3bb79938ae06102db7e5cf53f5da32923d7
 SHA256: 07b4194efffd4d226c2b21473b4737df1d8ecb7feaa54aaa869f4f50ca7cb69a
 
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.0.8
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor-1.0.8-test-rootless.deb
+Size: 342900
+MD5sum: 41531423776161dafe9946905e81ba58
+SHA1: 407a4eb57111d50e35c9565a4bcd0c92c5c4ae94
+SHA256: 73609b0a96f0fc62a870d7d239eec8090929aadf06c4c7a7c7feed92998ab23b
+
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.0.8
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor-1.0.8-test-roothide.deb
+Size: 342652
+MD5sum: 4b799a5ed03b68f837a8d45fa25bf4b4
+SHA1: e0431b3b6169bf24e1836d508b964d1cdef678fe
+SHA256: ac5b05369135b1420b1183a7926d5df1909a23f598b06d116bea690af9dd3f8c
+
 Package: com.jiboteng.jiboyetai
 Name: 季伯液态 ios 27(roothide)
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
