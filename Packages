@@ -1,3 +1,43 @@
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.0.5
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor_rootless.deb
+Size: 321132
+MD5sum: 68cbf67f2ac10509b315f92dc9f31ff1
+SHA1: 1ff22678851fc3374d07c78f5385c410a29ff080
+SHA256: 0b11ac0985168889661ef6d06b5a52c2ebeddc0cbda15095d1de88be71a34f58
+
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.0.5
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor_roothide.deb
+Size: 320954
+MD5sum: a64d06eb42be7738c913f06a0ee0ddb5
+SHA1: 5e49d3bb79938ae06102db7e5cf53f5da32923d7
+SHA256: 07b4194efffd4d226c2b21473b4737df1d8ecb7feaa54aaa869f4f50ca7cb69a
+
 Package: com.jiboteng.jiboyetai
 Name: 季伯液态 ios 27(roothide)
 Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
