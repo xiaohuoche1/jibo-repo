@@ -333,6 +333,56 @@ MD5sum: 61422d8f9374f29d5571ccb9c65c9c3a
 SHA1: 212ce6866c8d9099b61ac943406908417cc3b8fa
 SHA256: 9496ada4871dfdf31940f06aee6033b67b212575abb4f538ba74ed540e656f73
 
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64
+Version: 2.4.1
+Installed-Size: 2044
+Filename: debs/WeatherClock-2.4.1-test-rootless.deb
+Size: 315500
+MD5sum: 1acac55c66f4e434459dc7b1a20f1be2
+SHA1: ed24befe55ef369f51bdc4f7b55b2ccf17d3a292
+SHA256: 015930ffaacc49dcea07df8ca044d920bba9dde9982745a59d44c7ba18339d8b
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64e
+Version: 2.4.1
+Installed-Size: 2044
+Filename: debs/WeatherClock-2.4.1-test-roothide.deb
+Size: 314484
+MD5sum: 3be950429037f47a46a4cc98318d4c36
+SHA1: 46101e0ea51e226aed350bc0da512446b8b7ff8d
+SHA256: b4e192a76bf274c62134e8ff82979f14d246553a8b508bf81e710797f183bf55
+
 Package: local.jibo.sensor
 Name: 季伯传感器
 Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
