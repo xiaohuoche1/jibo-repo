@@ -1,0 +1,17 @@
+Package: xyz.cypwn.k2gecamen
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Version: 1.1.3k
+Name: K2gecamen
+Description: 隐私相机，轻松捕捉照片、视频和音频的时刻。Capture moments with photos, videos, and audio in the background with ease.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Architecture: iphoneos-arm64e
+Filename: debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64e.deb
+Size: 3773476
+MD5sum: 0c13cbfda54807b882982a5336767029
+SHA1: 0bb3911309fea771af54ce13e6b9e93cd56ee850
+SHA256: 224466e42f40ee0e1e97c62254f3a99a576df0ff256a279defcb6ce524a6bd1a
+
