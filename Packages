@@ -14,6 +14,23 @@ MD5sum: 319b5fa95921125877a210da3fbb781b
 SHA1: dd604c2a44acb50a856442e76c7d0c6ef12a3e5a
 SHA256: 2272cb2921a8dd187e2be56e3974a5fdd12f94cc4cb0702b6c967c734e109a92
 
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1-15
+Author: Amy While <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: A modern APT package manager frontend
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Packaging
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+Filename: debs/Sileo_2.5.1-15_iphoneos-arm64e.deb
+Size: 3064128
+MD5sum: ddc85f9a52feb99fb9b3e09773f8512d
+SHA1: b7f3dc2984bd3ff68302bf82d955288997363a33
+SHA256: ffb9cd236b6aca7020a791fbc4efd40f9d7ead179d25db67711368e07094a67f
+
 Package: xyz.cypwn.k2gecamen
 Maintainer: CyPwn
 Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
