@@ -1,3 +1,19 @@
+Package: com.oakstheawesome.solo
+Name: Solo
+Description: An iPhone Duo inspired UI tweak
+Maintainer: OaksTheAwesome
+Author: OaksTheAwesome
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 1792
+Filename: debs/Solo_1.0.1_iphoneos_arm64.deb
+Size: 417306
+MD5sum: 319b5fa95921125877a210da3fbb781b
+SHA1: dd604c2a44acb50a856442e76c7d0c6ef12a3e5a
+SHA256: 2272cb2921a8dd187e2be56e3974a5fdd12f94cc4cb0702b6c967c734e109a92
+
 Package: xyz.cypwn.k2gecamen
 Maintainer: CyPwn
 Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
