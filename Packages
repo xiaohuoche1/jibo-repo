@@ -17,6 +17,23 @@ SHA256: 2272cb2921a8dd187e2be56e3974a5fdd12f94cc4cb0702b6c967c734e109a92
 Package: dev.duoya.encorelite-zh
 Name: Encore Lite 汉化补丁
 Version: 0.2.3
+Architecture: iphoneos-arm64
+Author: 多鸦
+Maintainer: 多鸦
+Section: Tweaks
+Depends: ellekit
+Description: 适配 Encore Lite 0.4.9 的简体中文汉化补丁。
+ 适用于 Encore Lite 0.4.9，为其控制应用（主页、故障排查、存储的文件、实时日志与各类提示框）、
+ EncoreLaunch 启动提示和 App Store 提示提供简体中文文案。
+Filename: debs/dev.duoya.encorelite-zh_0.2.3_arm64.deb
+Size: 17344
+MD5sum: 6759815369d42c9b0018dfd0526885b5
+SHA1: 60ad92ff98486cd3c6018b33176468f17e8999eb
+SHA256: d99786051f09a89acf30d47e06d7187f5f7d7a2e66a98c0ca95f4b48ad8c8a8a
+
+Package: dev.duoya.encorelite-zh
+Name: Encore Lite 汉化补丁
+Version: 0.2.3
 Architecture: iphoneos-arm64e
 Author: 多鸦
 Maintainer: 多鸦
@@ -30,6 +47,26 @@ Size: 14072
 MD5sum: 0269cc66084cdd00dd464d2d216a150b
 SHA1: 8559b26a7ba56695047d952e73b6db53a9a61da3
 SHA256: 1033252afc065b81fdbc5b51c2a4de5e0964db3fefd99d4893ecdca8ceccc3e8
+
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.4.14
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 17185
+Filename: debs/dev.px86.encore-lite_0.4.14_arm64.deb
+Size: 2882120
+MD5sum: 4e2ca598a912965dd7c0b5a92fe4a36f
+SHA1: 61a1195037d6c82cb40f32e7b498de5cbaf33e35
+SHA256: 3b08741918a9c1a350463ebd373e41cba2c170569f13345d90932fb1d5af7b9b
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
