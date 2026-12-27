@@ -14,6 +14,43 @@ MD5sum: 319b5fa95921125877a210da3fbb781b
 SHA1: dd604c2a44acb50a856442e76c7d0c6ef12a3e5a
 SHA256: 2272cb2921a8dd187e2be56e3974a5fdd12f94cc4cb0702b6c967c734e109a92
 
+Package: dev.duoya.encorelite-zh
+Name: Encore Lite 汉化补丁
+Version: 0.2.3
+Architecture: iphoneos-arm64e
+Author: 多鸦
+Maintainer: 多鸦
+Section: Tweaks
+Depends: ellekit
+Description: 适配 Encore Lite 0.4.9 的简体中文汉化补丁。
+ 适用于 Encore Lite 0.4.9，为其控制应用（主页、故障排查、存储的文件、实时日志与各类提示框）、
+ EncoreLaunch 启动提示和 App Store 提示提供简体中文文案。
+Filename: debs/dev.duoya.encorelite-zh_0.2.3_iphoneos-arm64e.deb
+Size: 14072
+MD5sum: 0269cc66084cdd00dd464d2d216a150b
+SHA1: 8559b26a7ba56695047d952e73b6db53a9a61da3
+SHA256: 1033252afc065b81fdbc5b51c2a4de5e0964db3fefd99d4893ecdca8ceccc3e8
+
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.4.14
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 17185
+Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64e.deb
+Size: 2875572
+MD5sum: c60f30d10fc1e75c3617712593790c02
+SHA1: 392e62332c3ba3495ea284e03a9f9c5de2e6cb87
+SHA256: 25afc191f5e2bfe3e628ec8eed9b036b6e9e8aea9b7d9ff5c7747c70f66d36a3
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-15
