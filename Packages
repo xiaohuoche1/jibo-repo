@@ -132,6 +132,50 @@ MD5sum: 36f40c8cb51a45b57046760a3a206b37
 SHA1: bfdf20b03c765c6d7dfa5b43259f14b189019ae2
 SHA256: b14f07b3afde196beaf0bb6598d7526e047a771dcacb7084aa38761878cfa73f
 
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.5.2
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 42850
+Filename: debs/dev.px86.encore-lite_0.5.2_arm64.deb
+Size: 4815728
+MD5sum: bb4e8b8230d246b44ee7e9c4822e4a93
+SHA1: e592320ed99315be32388e62df1f48556e2f5385
+SHA256: 06d655ed0170665606e9b8fab6279e82921534b228720cbfed2eb5f991091021
+
+Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.5.2
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Installed-Size: 42850
+Filename: debs/dev.px86.encore-lite_0.5.2_arm64e.deb
+Size: 4817644
+MD5sum: 89d5357d927f4546cf810736080c228c
+SHA1: 302001a881fa1b2dc093848e3d51de1d7c0297e1
+SHA256: 2a87ec2b8de5bedbd370f6032a6a800ced5fe31c67f945da86c04566d33c9ed7
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-15
