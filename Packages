@@ -114,14 +114,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64e
-Version: 0.3.43-2
-Installed-Size: 1452
-Filename: debs/JiBoKeyboard-0.3.43-roothide.deb
-Size: 412704
-MD5sum: ffc915a11dd5f9fd3bf8ba22b98c37e4
-SHA1: ab2fa63a324cc834de56aeba52e29b2a3adbe204
-SHA256: 692dd89bf50768dbe82f4deb0ae40a63263ff5db56c21515bc00b041edd6644e
-SHA512: 079ae9b0d859ea9d8450ad8f5e890eb8f7d69da7e9d487341d976332732c542cfe524318957d067187343024cd1de85ad923f71a814479431918756ae4553f09
+Version: 0.3.42-2
+Installed-Size: 1448
+Filename: debs/JiBoKeyboard-0.3.42-roothide.deb
+Size: 413476
+MD5sum: 0bf2896bd1d3ac7ce7f951fe2f92c1e1
+SHA1: d54fbbb6fb1e6f533f3bc8d4ff74c342ea6357ad
+SHA256: 22a5a032a3f9eb1aec7332d8b2670764719989733dd82671ee409dce8eef5969
+SHA512: b9699cb23f767a986a8a88749e605ff4c544f3cd19ab25f9f683ff1118fd98029ad89fcedb3b47d23244396641783518dfb3eabb5d3cf370dcc46c40252a4869
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jibo.jibokeyboard
@@ -132,14 +132,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64
-Version: 0.3.43-1
-Installed-Size: 1452
-Filename: debs/JiBoKeyboard-0.3.43-rootless.deb
-Size: 412800
-MD5sum: aea7c487f44d8d5e03a3c01d29526b7a
-SHA1: 7c29fd6f3a33ad06b6716e963efb675e9cb97c33
-SHA256: cbc60fac9aa49b0ba7d8e4a7beac7d7ba2197eaabd9823cac3f63112feda9c5d
-SHA512: 5a847d45689807c68379d60651157dd56ed93d03d19a37c9605a32319b7ffcfa0af14a3644a18672246fc19a562ab6b545d0d891306c4659779b5497025b358b
+Version: 0.3.42-1
+Installed-Size: 1448
+Filename: debs/JiBoKeyboard-0.3.42-rootless.deb
+Size: 413586
+MD5sum: 85b071c6b2ebf99e27a8e7e1da981960
+SHA1: de6bf6f6fdc6bdda6348759fdcc02f5aa6ac7c2a
+SHA256: ec7c61343e94be61ee28835d272e8e703e0c0cad74064a41c7488d0d5c9108c5
+SHA512: 4b6a76363b105b065e127a44a7d2a5e612f0f11175b19f960391bfabedf4a3ad5e7a695b04a86d1e562028aea3ee39ff201439bfcc409e1be5e1e52b875e53fa
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.thermal120
@@ -506,14 +506,14 @@ Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Architecture: iphoneos-arm64e
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 1876
-Filename: debs/JiboSplit-1.0.1-test-roothide.deb
-Size: 481136
-MD5sum: b4f927bc8ad19cfe09cb0b8b68a158f1
-SHA1: c41aab0d842a8acf01dde038a0f112bc5c5e2ac2
-SHA256: d2288b973fbb4489e13824a8779641c3bd095b377de702ffa746c58f3da31781
-SHA512: 8e40303144d6f9b23d1eb7ec1ae6a75b04761c2dd1446d9be6a3ea26398fdc1fe8517347da44b4ee4b6389258badff344330cbc7d2ffc3d56c1ffba8344cbe59
+Filename: debs/JiboSplit-1.0.2-test-roothide.deb
+Size: 483584
+MD5sum: df7537aabf5c967cd90db8ce86845f70
+SHA1: 90dffb7c45788fafd5a1b27d019f2ee6e7797131
+SHA256: ff6929bab48c580cfd85e60fcdcc18652d2fa6947f85df7e24a852842f3c51d8
+SHA512: 687b3182b8129e308db538a145083c1ec1fd017cd475038d610803d34b1b254d10e38498bdb6ae9b88a871a787c4b30aedb39022c2050729fd0ecf1e2c653f4e
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.split
@@ -524,14 +524,14 @@ Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Architecture: iphoneos-arm64
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 1612
-Filename: debs/JiboSplit-1.0.1-test-rootless.deb
-Size: 481760
-MD5sum: 64cc42f6c7f4167095f2c05d947f5c58
-SHA1: 3b197752ae45581ecf1430e5fbacae0611651ac5
-SHA256: fb3151a3959e844ec7ab371b23098a1f9c3132b41a504d3d4f35e4960cd6dd89
-SHA512: 5c2829011b903bdc9938f14c2128c757fb6596785d4136e3b28af0f5d543fdaf457f206a730bc4fcb69c675e5e5e230832578129d3c63065a0142e143e4cfc3e
+Filename: debs/JiboSplit-1.0.2-test-rootless.deb
+Size: 482570
+MD5sum: c0d86580300d8d1d35c15248908dad7e
+SHA1: 00be23ad87c73368f929a12915fa95163ddad63d
+SHA256: ef2524e913a16d4b7407fef33e2d3e291ac7411397cc699fbd963b122bc5bcd2
+SHA512: a6a763b5da0230d71c1a36666f2f3f5f6bc4d60695135e20b156a91e5659b1ff5f30d33bdfc0ca5f938b1afac36cede04ea777e9d468c76a81bf4d1cbaaf337a
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: local.jibo.batteryicon
