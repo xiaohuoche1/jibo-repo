@@ -1,39 +1,853 @@
-Package: com.oakstheawesome.solo
-Name: Solo
-Description: An iPhone Duo inspired UI tweak
-Maintainer: OaksTheAwesome
-Author: OaksTheAwesome
+Package: com.jiboteng.bordermarquee
+Name: 季伯灯
 Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Architecture: iphoneos-arm64e
-Version: 1.0.1
-Installed-Size: 1792
-Filename: debs/Solo_1.0.1_iphoneos_arm64.deb
-Size: 417306
-MD5sum: 319b5fa95921125877a210da3fbb781b
-SHA1: dd604c2a44acb50a856442e76c7d0c6ef12a3e5a
-SHA256: 2272cb2921a8dd187e2be56e3974a5fdd12f94cc4cb0702b6c967c734e109a92
+Version: 0.4.44
+Installed-Size: 692
+Filename: debs/BorderMarquee-0.4.44-roothide.deb
+Size: 162160
+MD5sum: 922f5ceb6cf8825252d476c0aa34e624
+SHA1: aebf3fcc70b5febd2e4310d36f9a42ccbf7238f0
+SHA256: 4343811509d088bda07b861d23f6ee28f2644da0ce358b0c5985a97196f47c84
+SHA512: dd6fa63a301f30575dcc8f18f2b4ca33de506e470f4bde5ec29f471f2b2acf628b1f2cea4afebe8db98f7d99ed32832a9094272e3beae64292ee7c9a8a2b38a0
 
-Package: com.xiangketang.akduafix
-Name: 应用商店登录修复
-Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
-  原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
-  做法：只注入 akd 一个进程，只旁听 NSMutableURLRequest 的 setValue:forHTTPHeaderField:；当请求发往 gsa.apple.com 且不是在设置 User-Agent 时，顺手补一条较新格式的 akd UA。其他 host、其他进程一律不碰，不改系统文件，无轮询、无定时器、无文件读写。
-  效果：设置里的「媒体与购买项目」以及 App Store 账号登录恢复正常，可正常下载、更新 App。
-  适用范围：iOS 17.0 ~ 17.3（CFNetwork 1490.x / Darwin 23.x 的 akd）。
-  一键停摆：在 /var/mobile/Library/Preferences/ 放一个空文件 com.xiangketang.akduafix.off，重启 akd（或注销用户空间）即完全不生效，不必卸载。
-Maintainer: xiangketang
-Author: xiangketang
+Package: com.jiboteng.bordermarquee
+Name: 季伯灯
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Architecture: iphoneos-arm64
+Version: 0.4.44
+Installed-Size: 692
+Filename: debs/BorderMarquee-0.4.44-rootless.deb
+Size: 162228
+MD5sum: 5322836bc87a2d240862077f5c8f39b8
+SHA1: 01d88179df16493281eb0f5b001a0570b5fe7454
+SHA256: 594a86afb47967891b4cf85b4b5b0b8efae4cece127d21b244d1afc951b7eb32
+SHA512: 552e3562bc97670a866a2b7fd514f984c3f88bbf6e457d28bb2311f52ee3d230b8a8e876e9cb5ba6f8b3d1a8c3283ef470f924e7b2aa6d12062a97b2225fd08d
+
+Package: com.jiboteng.islandpika
+Name: 灵动岛宠物
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片，加十二生肖（鼠牛虎兔龙蛇马羊猴鸡狗猪），再加九只最近很火的——卡皮巴拉、线条小狗、柴犬、胖橘猫、大熊猫、小黄鸭、乌萨奇、奶龙、奶蛋，一共二十五只，全部纯代码矢量绘制。宠物组里十三只（老四只 + 这九只）排成三列卡片，十二生肖另排一组，每张卡前面带一张预览图、下面一个开关，点卡片也能开关。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Architecture: iphoneos-arm64e
+Version: 1.8.0
+Installed-Size: 984
+Filename: debs/IslandPika-1.8.0-test-roothide.deb
+Size: 244524
+MD5sum: 4667b98bb88980797a85ce0344392b8c
+SHA1: 59515aa9b1768cd89343860b3b56c1279c0bdaeb
+SHA256: 2c5c4ba3a1d515805fe31daf6820e4de0bbf619be67aecab6f925100b45893e5
+SHA512: b63d787a81a01bf99a99d65f094d7e4ee667e5c6832b1aef8d87ba9a532d68a90f264a7248ab087b018b7b39aa1c5cfb084f91a5c01a74c4bd16048eee9c9ed3
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.islandpika
+Name: 灵动岛宠物
+Description: 宠物贴着灵动岛边框绕圈跑，外加锁屏充电、音乐律动、桌面乱跑、通知叼信，全在一个插件里。
+ 岛边框跑宠物：贴着灵动岛的真实边框绕圈，岛被音乐、录屏、来电撑大时跑道跟着变，近大远小，带渐变光影。无灵动岛的机型会显示一条模拟灵动岛（真胶囊圆角）当跑道。
+ .
+ 皮卡丘、开心猪、小恐龙、自定义图片，加十二生肖（鼠牛虎兔龙蛇马羊猴鸡狗猪），再加九只最近很火的——卡皮巴拉、线条小狗、柴犬、胖橘猫、大熊猫、小黄鸭、乌萨奇、奶龙、奶蛋，一共二十五只，全部纯代码矢量绘制。宠物组里十三只（老四只 + 这九只）排成三列卡片，十二生肖另排一组，每张卡前面带一张预览图、下面一个开关，点卡片也能开关。
+ .
+ 锁屏充电宠物：插上充电线从锁屏底部游上来，头顶气泡显示电量，待着冒闪电；拔线或解锁都会游走，只待在锁屏。
+ .
+ 灵动岛律动边框：检测到在放音乐，就沿岛边框画一圈流光和波形条，暂停自动熄灭，岛撑大时边框跟着变。
+ .
+ 桌面乱跑宠物：桌面随机路线走动，走到边转身，偶尔坐下歇一会儿；点它跳一下，拖它跟手，松手跑开，其他区域触摸全部穿透，不挡图标。
+ .
+ 通知叼信：通知横幅出现时，宠物叼着信封从屏幕边跑进来，停两秒再跑走，不拦通知本身的点击，位置压在通知横幅下方。
+ .
+ 互动：点一下跳一下，连点两下冲刺，长按让它停一会儿；充电睡觉冒 Zzz，电量低于 20% 走得慢，放音乐跟着节奏颠。
+ .
+ 自动避让：横屏（相机、视频、横屏游戏）或前台应用是游戏时，宠物、边框、叼信自动收起并暂停动画省电，退出后立刻恢复，不改你的开关；两项可以单独关掉。
+ .
+ 换宠物：相册选图或从剪贴板粘图，建议透明底 PNG，图片自动缩到 256px 解码，不会因为大图进安全模式。设置页还有「恢复默认设置」，改完立刻生效，不用注销。
+ .
+ 适配 iOS 15.0–17.3.1，无根 / 隐根分别出包。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Architecture: iphoneos-arm64
+Version: 1.8.0
+Installed-Size: 984
+Filename: debs/IslandPika-1.8.0-test-rootless.deb
+Size: 244600
+MD5sum: 170aa16953ac9b688a508210d618c44e
+SHA1: 93f4d1cf0a133bf7f9d6176f8a0d3c7a3c26eb00
+SHA256: 10b3804e60ab6a63b943a2723098ced72e3abdf53af3db36b31067ee9cc42622
+SHA512: 1fde889e1794d9d15f70f475a12081b771b0f9837f4cb1bf4ca86ec73316e4810b8d66c8ef0002eb16f147437fd543c3dfb3d5e23f83b3433585bc3751ea9570
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jibo.jibokeyboard
+Name: 季伯键盘
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Architecture: iphoneos-arm64e
+Version: 0.3.38-2
+Installed-Size: 1404
+Filename: debs/JiBoKeyboard-0.3.38-roothide.deb
+Size: 401960
+MD5sum: dcfe44dd24e3585ac09f46ee18bedf5d
+SHA1: b5ed01c2f551f75e22c4805f16730d4a398a2cfe
+SHA256: 0576200094b2b29ab6d1bcec003114b553926c1f718d357e35e1d10863c8ccc2
+SHA512: bd63236426000a5f7557cbe1cf931cda81a7fa2160b4254d14fb7c6dabf2a01deaf7ad6e7f80107c29306f9e465ff62867a7773d1c7136cba56871334992ffa9
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jibo.jibokeyboard
+Name: 季伯键盘
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Architecture: iphoneos-arm64
+Version: 0.3.38-1
+Installed-Size: 1404
+Filename: debs/JiBoKeyboard-0.3.38-rootless.deb
+Size: 402060
+MD5sum: f6685868ae2815589b9f9859bcaf6732
+SHA1: 5bb2fd6cbeb3729174ae7de1bca67d64c027ab61
+SHA256: 6c8cf7528de97486a5936a2f78f4d8adfed389cbda6eb207d81a0d91cf510173
+SHA512: 4177b0e043da56b20132780ac4e4a485b844bcb4f10669d43fc8f51c363fe4dc535205bc10d913c6e45375eaaf010f54460656287cb24180acb2cd082244f6bc
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.thermal120
+Name: 季伯温控/120hz
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Architecture: iphoneos-arm64e
+Version: 0.2.6
+Installed-Size: 536
+Filename: debs/JiBoThermal-0.2.6-test-roothide.deb
+Size: 127674
+MD5sum: 02cae29bba3b1b00e8a26aabeb99b49e
+SHA1: f8ab9615ec2b9aadae50632c8590733f05cdd1ae
+SHA256: 3e16f7a80dad6f4a7e11dfba53829015cd917fd8f71eae6a09eb1e7e1a80faa6
+SHA512: 36d99a32cd833a02d70762383ce5b22fd912fa764b9d609d6ef8771b441c01b1bfd06c0c017587ede646ee4ea875121ff0efdffb5104f84e7af6287c175d0f6d
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.thermal120
+Name: 季伯温控/120hz
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Description: 户外锁亮度不自动变暗 + 120Hz 刷新率锁定（iOS 15.0–17.3.1，rootless / roothide）
+Architecture: iphoneos-arm64
+Version: 0.2.6
+Installed-Size: 536
+Filename: debs/JiBoThermal-0.2.6-test-rootless.deb
+Size: 127648
+MD5sum: 44b00ab10dd5eaa3bfc74912e866a19f
+SHA1: c2c17c812ad647f08baaf31232b8fb74811fe2a9
+SHA256: 656c9765f82e7af9aedff6e192f03381c867b33d4f338b82a75c5daa2caebd46
+SHA512: 7afa3d51427d357cfb7368cd6f7e3429e03bf47a810716c622d159e2b391c39dfdf4a4c4c995f5daed7e5175a8a1b00576386e81f445bdc6912cf675e3ac4472
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.zaka.jibocleaner
+Name: 清道夫
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Utilities
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Installed-Size: 3728
+Filename: debs/JiboCleaner-1.6.0-test-roothide.deb
+Size: 2838518
+MD5sum: 10deefd94a1d23e0c8435eb88281d550
+SHA1: 9bc6973194189a5eb600291da6f0ce172b519e82
+SHA256: 4268c94367bc5ea8ec4ec91ed5396c9011ca0c57615edabde210512aa8e7262f
+SHA512: e8af43a3797dde41637e44a0624f5535c4ac38ad064e61b6c891841ba50a457828710fa0ad991d7fe8b938810fabfa1636418fb33b6d35ced1bbf908427cd155
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.zaka.jibocleaner
+Name: 清道夫
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Utilities
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.6.0
+Installed-Size: 3728
+Filename: debs/JiboCleaner-1.6.0-test-rootless.deb
+Size: 2838390
+MD5sum: 65f8e2486e6c6665ecddbe439357671e
+SHA1: 99fc87a46561986ddcb5bfa3a9da0e8f444479e9
+SHA256: 2791c567b4b787d00927f964c2fe5f2ff21eaad8c9852e3f385c0fd2ee292452
+SHA512: b049f3a55ff4cb61d55892c7bafd886d6c415e72155dc6f445761691a157747fa7f400867dc355e0e7855e96f5f33c0ace7ffb4cda0b8eca8af836631fa29079
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.3.3
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.3.3 图标换高清源（1536 直接出全套，小尺寸单独提亮）；
+ 1.3.2 换图标：开口玻璃仪表环 + 心跳线（去掉白底圆角，全尺寸重出）；
+ 1.3.1 修隐根下「助手未安装」：补 roothide tweaksupport 前缀探测、postinst 三前缀补 setuid、开关不可用时给出原因；
+ 1.3.0 换新图标（玻璃球数据环）；新增更新弹窗，启动自动比对软源版本，更多页可手动检查更新；
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor-1.3.3-test-roothide.deb
+Size: 1997404
+MD5sum: 959dcb21bf57b4b75c93a7e2e924efe5
+SHA1: e23979d99f412b5546def59951ec99e09afa9f8e
+SHA256: 41763931095fc5f939ad03ba1804959b42e50017747d0ce467136ff69b20f7e5
+SHA512: f97cef1646a4dac3aa33b7d54dfd612b9af0e5f912ea18c927c902243e3d593a555e78aef5e516ed15771453dcee386f3a656cbeb29d423433abb4de5985b67e
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jibo.monitor
+Name: 季伯监控
+Version: 1.3.3
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.3.3 图标换高清源（1536 直接出全套，小尺寸单独提亮）；
+ 1.3.2 换图标：开口玻璃仪表环 + 心跳线（去掉白底圆角，全尺寸重出）；
+ 1.3.1 修隐根下「助手未安装」：补 roothide tweaksupport 前缀探测、postinst 三前缀补 setuid、开关不可用时给出原因；
+ 1.3.0 换新图标（玻璃球数据环）；新增更新弹窗，启动自动比对软源版本，更多页可手动检查更新；
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Maintainer: 季伯
+Author: 季伯
+Section: Applications
+Architecture: iphoneos-arm64
+Depends: firmware (>= 15.0)
+Filename: debs/JiboMonitor-1.3.3-test-rootless.deb
+Size: 1997702
+MD5sum: 65e845ef0b3fe71dc612c1f0b75b8687
+SHA1: f40e865dee9b347e9838ae8031e11d8a1159d9a5
+SHA256: ef573ac083f0a0b103431ea8c0899dd3d6f4e8e62782ce7d97d6e4d5706d89a5
+SHA512: f7153c6f88f488118a760f57f4511bf184ab358a169db81a23b31e8656d8d1770c12f7e53488f737fdd7fae52e9810f3dd61436d74c091311cd2e3989538663c
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+Architecture: iphoneos-arm64e
+Version: 2.0.24
+Installed-Size: 916
+Filename: debs/JiboOrganizer_2.0.24_roothide.deb
+Size: 291636
+MD5sum: 7b960bf49140970504dddabc6408e21c
+SHA1: b0437861ac1d328ecfc55bf039d7971ed44fa5dd
+SHA256: 8f48f81cb1ddc160c1c288715fa4a202fe2ee6fc2c22db2dd731f40e6e54d55e
+SHA512: 70558d63ecebbf590895722864d09a780649af77331bf32c836995c4935b665f7d08251499ff39160fd85fa59ccf4b687cb236ccd0173e8860c1b55ad71ad253
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
+Architecture: iphoneos-arm64
+Version: 2.0.24
+Installed-Size: 916
+Filename: debs/JiboOrganizer_2.0.24_rootless.deb
+Size: 291574
+MD5sum: 76127dfb25ab6301cf59f90f6045cb23
+SHA1: c2082cf00c095c0941e3e853690572c721417498
+SHA256: 7f8bc1ecb21cc7fc54ca66f7efa016a230505aad818738fefbf72acca3bb0c26
+SHA512: 808623b0eb50fcb07442ebe7413500b9c8f41f7d7d7f236725924b57c08ec23e6d0742fa98e1e5b55ec36bbac4abd7e7fcb0fa194cbbc686c3e98631339b438d
+
+Package: com.jiboteng.quick
+Name: 季伯快捷
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Architecture: iphoneos-arm64e
+Version: 1.3.115
+Installed-Size: 3512
+Filename: debs/JiboQuick_1.3.115_roothide.deb
+Size: 1457250
+MD5sum: 00b7fa1234606b4775a369f6a00ef0ee
+SHA1: 184efda386c0f6a78bcaa822b5c221d60b348393
+SHA256: f3e068d717d28ea2f88e0a06f99b3389d09d434e6d4751e739d88616558ac0db
+SHA512: a22f741810429e4b462d6ade5e1553920ebbc8376aa02f48471a9dcd3b7d3c26f336cc966944ae099efea0ffaa0a41ac6fc51057e0f0e3821e701d4c7109cec0
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.quick
+Name: 季伯快捷
+Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
+ 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
+ 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
+ 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
+ 可指定在某些应用（默认相机）里自动隐藏短柄。
+ 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
+ 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
+ 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
+ 触感反馈（面板展开、选中、长按）可在设置里开关。
+ 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
+ 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
+ 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
+ 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
+ 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
+ 面板支持居中显示（横屏 / iPad 更合适）。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Architecture: iphoneos-arm64
+Version: 1.3.115
+Installed-Size: 3512
+Filename: debs/JiboQuick_1.3.115_rootless.deb
+Size: 1457484
+MD5sum: 218ff118a5d22377f00314cf545b9a4d
+SHA1: b96d900c381f77208a682b279534616f3fb6f48a
+SHA256: 55d8546af235b953070ced5d7458be457905956ded5939b9ddc1bff0c880198e
+SHA512: 38199edd8b6b8cd7f5ef973341a999a714318a8a9466a7f36b1409925e09e1a1f4baed5ef5d4ae0c5e19e3e09f0fb33148f4d62139fe4a73dd31eb50600917a1
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: local.jibo.sensor
+Name: 季伯传感器
+Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.sensor.rootless, local.jibo.sensor.roothide
 Architecture: iphoneos-arm64e
 Version: 0.1.0
-Installed-Size: 360
-Filename: debs/AkdUAFix_0.1.0_roothide-arm64e.deb
-Size: 4060
-MD5sum: 20d2a6f00006adad9c0a6aee7f23f035
-SHA1: a354083e08cc4e6f01ca263e503a7f30e0876d37
-SHA256: 37179f7c794476f7e857760794c895921c7a2c9e98702fa3c6e3199ad66764e8
+Installed-Size: 244
+Filename: debs/JiboSensor_0.1.0_roothide.deb
+Size: 24390
+MD5sum: 1bedc6102158019fb0976fbd2d401e72
+SHA1: 7f692ea4ba4644efa1ad0bcbf7a3904e83e81adc
+SHA256: c31e3400ae57074c5a38d50330995352e003be7586a7f6e751852c35ebb21883
+SHA512: dab339093c1c39577ffc6584412d25ebe6afe4df36833e3d73db62a3e76bcde1039e3b1e8256ad078d2e3c815c266fdab827b34b2fc050c086fc25a9f50d456f
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: local.jibo.sensor
+Name: 季伯传感器
+Description: 按进程屏蔽 CoreMotion 陀螺仪/加速度计/磁力计/设备运动等公共接口。总开关 + 七项分控 + 设置页诊断。iOS 15.0–17.3.1，rootless / roothide 双引擎。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), preferenceloader
+Conflicts: local.jibo.sensor.rootless, local.jibo.sensor.roothide
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 244
+Filename: debs/JiboSensor_0.1.0_rootless.deb
+Size: 24838
+MD5sum: 8f62d6713ad0cebbb87791835aedb3e3
+SHA1: 73771d5a5efc0e01c2d50f5d841309fa675b0787
+SHA256: 9244cf4a9527bc3640ed370bc7305272555eb0fece7ddd50affecc5707d2a86e
+SHA512: 1a06784f602a247c9de4cc6757782bdf59fb536eafcf7b65a3f638b4972f37e250629a066a81529e124f0ad0e47fae6e5c671735eaa2d9f3adffdfbc3c0831c5
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: debs/JiboShot_1.0.7_roothide.deb
+Size: 241516
+MD5sum: 8d1e8084695ec7b4080ea237bbabbbc7
+SHA1: a30b739d27493d87380456edd2c93ed090a9eda2
+SHA256: daae30fa3ba053e46e73e7f250fbf6cf6108a81930cc36b41ab3080a61ff2371
+SHA512: 3d0da8b388fde5bee51fb119c0c87cefc91f385f85881002f8172ec0f7f470f0f407f8e92774047bd131702db59242e1230ab84be284a40f97b46778bc361c22
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: debs/JiboShot_1.0.7_rootless.deb
+Size: 241712
+MD5sum: 5d8300580085290a1019253b58cbcf33
+SHA1: 2c645d343bd319a5af9a4d8e01c0290100cda554
+SHA256: 35d25a975281c8ec87e249751e11e6f4425ae0943e426a44b06e956e81999560
+SHA512: 99bd603bab52e111642d55e0c8fe89e7004c21ecd8f393bb84d0881df70e912c50d8f87996808bcf0adb49ca25a1b94c47bd45974b2c32880eff45989e9ea1d4
+
+Package: com.jiboteng.sileotranslate
+Name: 季伯 sileo 翻译
+Section: Tweaks
+Maintainer: 季伯腾
+Author: 季伯腾
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Architecture: iphoneos-arm64e
+Version: 0.1.0-beta7
+Installed-Size: 556
+Filename: debs/JiboSileoTranslate_0.1.0-beta7_roothide.deb
+Size: 107174
+MD5sum: b17076d18da926e1d91dbbf1e464247f
+SHA1: 7b25f994952b9736f23c46cd230aeaa95865f8a5
+SHA256: b9adbf466470f331c1c8dd22224af072d0098249b65658b89c1360bdf8f08432
+SHA512: 8d730fc505c2f25a1eccb2171b3d2cbfdf60a4c0c7d9ea5dad12bb2a238f236bc3934176255fce3b421a0c9426c8b25587bd607ebcaa73492d6cc720f88ef622
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.sileotranslate
+Name: 季伯 sileo 翻译
+Section: Tweaks
+Maintainer: 季伯腾
+Author: 季伯腾
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Architecture: iphoneos-arm64
+Version: 0.1.0-beta7
+Installed-Size: 556
+Filename: debs/JiboSileoTranslate_0.1.0-beta7_rootless.deb
+Size: 107272
+MD5sum: 551aa334a02f52e89a2b8f8b443c70e5
+SHA1: 8408dea70d7014880e5cbb2c7cc40a7adae2f75e
+SHA256: 61763bb0fd63134f19879f332f87fecffcccb93f55a48f644de03fd21f5de670
+SHA512: 65baf95b8e51b818256abecd415ed8e1325376abbb687b11d14ef5f3ad8833f0c87affb1b54980b71a24b991d7177130bf8b0acaaeefa26e9d2aa8adcdbb4a76
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.split
+Name: 季伯分屏
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 1992
+Filename: debs/JiboSplit-1.0.0-test-roothide.deb
+Size: 471876
+MD5sum: 20cfd3e207f1305c8af7cb3c6eaa2c3b
+SHA1: 286cd324a62fb0b6ad2ea1a307a6120797af217b
+SHA256: 4ebeb63371cb840f0d57d775461159208fe404eaef0a86a9c81a20894b991407
+SHA512: 674f56b425948b23d8c972a66f10980749ef8652e61c84bcfa5acb9102eadef78af816f1a2c591c571f686d73bb4e34484186515311402ffa4e2c5c613064d03
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.split
+Name: 季伯分屏
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 1968
+Filename: debs/JiboSplit-1.0.0-test-rootless.deb
+Size: 471276
+MD5sum: 7527bb0dbb6ef9343d20759d96579e65
+SHA1: bedef4b321e1f399410a6b78f37242678ab8d79d
+SHA256: e63b924522c3b52b56a4b5b7739e0740bb943e38d67bfa1fe5856a9b3a1ca601
+SHA512: deff7b48fcc6fb94a12e7a94f25cd4783664a4911deb3b8b1fbe9d4c826430a90d0c5f6653af87cf8318fe3626c446636a3f8b5c69e3ed824377572d79bfd6c8
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.57
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（40 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画；打开电池图标开关会自动关闭系统自带电池百分比）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Filename: debs/JiboStatusBar-1.0.57-roothide.deb
+Size: 2500696
+MD5sum: c4bd52dd0c1d1ca16a4c69bcd9087d8a
+SHA1: c399e9553a4bffb8f6d83b0825eeab9dd96c8bb8
+SHA256: 495e4b0965fa82e1508330cd6db1899f0fa003681b3a8b58f5d89f7513f77b71
+SHA512: 46c0629ab32dbde865111420fe786cd8035e7e0ad11bde44faddc0adb5168285f4f47fa3a982827042980c0647c4c7a4d727a1288ed2e7bc0050298b1953e156
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.57
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（40 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画；打开电池图标开关会自动关闭系统自带电池百分比）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64
+Filename: debs/JiboStatusBar-1.0.57-rootless.deb
+Size: 2500560
+MD5sum: 9e30577215d49aacd3b2e502490fc911
+SHA1: 6a368a51b836a8aa4efe9a039a94e50aee061f68
+SHA256: 79a56a504510afa6d83f7b70ce3aa7251d9f605441650c7eab9ae0c060c6f145
+SHA512: b8560660818c689bbf4010b6cede18e862f08ec5857c9a1bd23e9e8fea030acce5b4934156d78201aeed3929c192521f04f16a31aaf66ba51ee73c680417854d
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.touchviz
+Name: 季伯触影
+Description: 把每一次点按和滑动都画在屏幕上，支持跟踪、笔刷、变形与自定义图片四种触摸特效
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.touchvis
+Architecture: iphoneos-arm64e
+Version: 4.3.5
+Installed-Size: 3708
+Filename: debs/JiboTouchViz-4.3.5-test-roothide.deb
+Size: 737032
+MD5sum: 86dd5cad9f08bc167d1ee2ea7745b778
+SHA1: eeed81bf49af98181636384b7e2a2df8475e2993
+SHA256: 393661f1dcecf7b55a70bd0e6dbfa36c6ab58b2f629f3cfcd3d3b01009e55fd2
+SHA512: af4521f6b914ceb6be0d440701144b1b857ac0849e669b9601a51ebe201f0bfab4eb6645ded7be8ea4a7b8c7fbb7a158c41619ed6407255d54b7b0543dd45bd5
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.touchviz
+Name: 季伯触影
+Description: 把每一次点按和滑动都画在屏幕上，支持跟踪、笔刷、变形与自定义图片四种触摸特效
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.touchvis
+Architecture: iphoneos-arm64
+Version: 4.3.5
+Installed-Size: 3708
+Filename: debs/JiboTouchViz-4.3.5-test-rootless.deb
+Size: 735922
+MD5sum: 853b875a897c6347f2ad9fcf15b54623
+SHA1: f5fee94adb48c1faa4d764fb0c9747cda55f4971
+SHA256: 01ce3f0049612823444a57ca56de4244c54fa407f5da6b1e33d908e58f844f0f
+SHA512: 521ecff07ea95d7e40a1b86ed1c716d46ab4662417cb51691e09e60f2df3b769f52c7d1445d74f94520d6f1ecf3ddff1d40cb82ece0a261c4b6fb3d3ce7adba1
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64e
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: debs/LockClear_1.1.0-beta2_roothide.deb
+Size: 1106714
+MD5sum: 97a2295c5ac52a52f4e29197e9e0f4c6
+SHA1: cf01c44ac04c067e028ae7d3b13fa6a22d737da2
+SHA256: a8b7f9b36d1ae8612c85803e1f68ae09e959eb81839562fe69abe5ee781057c3
+SHA512: 406cf8a21c0dcf7c1e3238ec424a2b3fa1325df7932a85e4935a6d668ac29bf9622a747becd2f5d24a6fd2eda34363737d2256e017d5141dc1fa20d2a43f3b32
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: debs/LockClear_1.1.0-beta2_rootless.deb
+Size: 1106834
+MD5sum: a83bc24260382aec8b51b1531a660c0a
+SHA1: bd08de798c55bca9fa38d6822c6cfb19bb8f8be5
+SHA256: 8304b2c39cd47c70ab8d19f55ca729c34b4384251c1d585b77d47c54799d21ac
+SHA512: 98a8d001da2de458e5442082533a10637dbba14e4aac73fcc65f18087d4adf4fbb3b94659faf15fa866f5ff84d84c2fe6c5a0170782327adad5b98d648c28798
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1-15
+Author: Amy While <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: A modern APT package manager frontend
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Packaging
+Icon: https://getsileo.app/img/icon.png
+Filename: debs/Sileo_2.5.1-15_iphoneos-arm64e.deb
+Size: 3064128
+MD5sum: ddc85f9a52feb99fb9b3e09773f8512d
+SHA1: b7f3dc2984bd3ff68302bf82d955288997363a33
+SHA256: ffb9cd236b6aca7020a791fbc4efd40f9d7ead179d25db67711368e07094a67f
+SHA512: e1c9491a206b729be22a0303f656d371e1d802687d023472fd00ea6b5be022e5c877ecd0c44c3d4d6a4162542021fcfadca0ff752fd4ae672015381f4aa09788
+
+Package: com.jiboteng.wechatnativecam
+Name: 微信官替相机
+Description: 把微信内的拍摄界面换成苹果原生相机那样的界面：照片/视频切换、.5/1×/2/3 镜头变焦、捏合缩放、原画质不压缩。只在微信内生效，不影响其他 App。适用于 iOS 15.0–17.3.1，无根与隐根均可安装。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Homepage: https://xiaohuoche1.github.io/jibo-repo/
+Architecture: iphoneos-arm64e
+Version: 0.4.32
+Installed-Size: 744
+Filename: debs/WeChatNativeCam-0.4.32-test-roothide.deb
+Size: 194494
+MD5sum: af0365042e7bdc6c6505d4f9a7866d7b
+SHA1: b6586f00a2e1129d961f8ce54a0fe66c3ec36457
+SHA256: 37089cac7f24648b90ded23e1c4f4b6463ad146c155cca9ea42e463736180d16
+SHA512: eb5ddbb4b22208fa1618fe7e357a7d81fa34dfa9a99a624d089ce12ad3f2af52a24a60854d383754b5578de55f10cf87639d9530dc92625c9a6ac7a9162b8a5d
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.wechatnativecam
+Name: 微信官替相机
+Description: 把微信内的拍摄界面换成苹果原生相机那样的界面：照片/视频切换、.5/1×/2/3 镜头变焦、捏合缩放、原画质不压缩。只在微信内生效，不影响其他 App。适用于 iOS 15.0–17.3.1，无根与隐根均可安装。
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Homepage: https://xiaohuoche1.github.io/jibo-repo/
+Architecture: iphoneos-arm64
+Version: 0.4.32
+Installed-Size: 744
+Filename: debs/WeChatNativeCam-0.4.32-test-rootless.deb
+Size: 194202
+MD5sum: 4e68d4efd9b99da695a59f7aeac4de1a
+SHA1: dbbeda2309aa5d203b1c0aeea585743cae6f18e7
+SHA256: 70cdbe4bcf54869d7b43b927aec538dc4b54e9a17f26b2bd4e1a34ea11b33da3
+SHA512: c0bed955a4cecb5dcf66bf3d74994424554c8ba6bdc70f3f3cc4e319c34d3b1162431145737c003fe5b76ee168d04de90ad4d9551faa845d9e6b3f3cdbde9bce
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64e
+Version: 2.4.1
+Installed-Size: 2044
+Filename: debs/WeatherClock-2.4.1-test-roothide.deb
+Size: 314484
+MD5sum: 3be950429037f47a46a4cc98318d4c36
+SHA1: 46101e0ea51e226aed350bc0da512446b8b7ff8d
+SHA256: b4e192a76bf274c62134e8ff82979f14d246553a8b508bf81e710797f183bf55
+SHA512: c651527504136cc166e326b0602d4545a55ad607fd70da7429983956ad9cd076cc3e26c8e4e8024510175baeb5602ad851156d6a24fea3f53ca95d9cd44398b7
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Architecture: iphoneos-arm64
+Version: 2.4.1
+Installed-Size: 2044
+Filename: debs/WeatherClock-2.4.1-test-rootless.deb
+Size: 315500
+MD5sum: 1acac55c66f4e434459dc7b1a20f1be2
+SHA1: ed24befe55ef369f51bdc4f7b55b2ccf17d3a292
+SHA256: 015930ffaacc49dcea07df8ca044d920bba9dde9982745a59d44c7ba18339d8b
+SHA512: 614b3c10cefbfda70aac815eaf4ea3ae6785802ae4f83de9f92bb38aa6e0064139dd74efd0431b21bd57bcff246319ec7fa5c80df070e0c8a9a85dac2252a1ae
+
+Package: ai.akemi.appsyncunified
+Maintainer: CyPwn
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Name: AppSync Unified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang
+Architecture: iphoneos-arm64
+Version: 116.0
+Filename: debs/ai.akemi.appsyncunified_116.0_arm64.deb
+Size: 34236
+MD5sum: 0c62d5c334603f5b3afaad002ed5677d
+SHA1: d7d67103d903d6db3f050af49bb4bf268df5ee35
+SHA256: d4b63da87e457ad55183091b4cd404c03d49d442d1892cd99d655ae2d4a5ed69
+SHA512: 719c3d858997e78931f4e2af8e55ef486b26f089c6fb78034f850a66864823f7c89604bd85ea0e3a317466739fdddaac5bf69923997c9adc49b17164499067a6
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5100), firmware (<< 26.0)
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Homepage: https://cydia.akemi.ai/
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Package: ai.akemi.appsyncunified
+Name: AppSync Unified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Architecture: iphoneos-arm64
+Version: 116.1
+Installed-Size: 668
+Filename: debs/ai.akemi.appsyncunified_116.1_iphoneos-arm64.deb
+Size: 34216
+MD5sum: af8668c7c4034c4a94c71f4a4b21a72b
+SHA1: 5f6eaaf78a5399d83d256d162d809690c1c6810f
+SHA256: 6d79828f93b8c070a281617534e5b8dead79c81b8e55beb6c5df4d23356fd325
+SHA512: e72b030efe67e47626348609c2764fd78dfe602af0e53b10c9e4a8d97c63710fb053fee87972b08fbbe3fa9fe47a7d3b651782c61d17ba7ef8525a1ebb6e7d10
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.4
+Installed-Size: 3820
+Filename: debs/com.jiboteng.jiboyetai_2.4_iphoneos-arm64.deb
+Size: 989388
+MD5sum: aa254cf0d8ac13551abdae3f7ac81bf6
+SHA1: 098b4c530ef31a55380b0647ffb314e70f47cea9
+SHA256: 01a4237c6d99891dde7a2017f0ba87ab1f2f5be854b839411154867393bfb3ee
+SHA512: 76eb8e423ce741ac6edc4db0354991858f0ccfa69d8a954a9503f9ea779d4742737b3f2eb3d16a7cc748de7b00fecd7759cee7171d6aa24e55fd1778f755e3c8
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.4
+Installed-Size: 3772
+Filename: debs/com.jiboteng.jiboyetai_2.4_iphoneos-arm64e.deb
+Size: 987050
+MD5sum: e905ddb35932fa6a7e29566de868c954
+SHA1: be30fadc443c227710a1322afc48076a10344fd7
+SHA256: 6c3a0718ea2648b9761f718ac7a743e5140728658c1cf18e4a75db0c2404a48e
+SHA512: f625b5d4ac964857f9d85b85b57c33e2bed2307e1ab31bac635f5a2a3648ad134fe339ddf53f105da6a4ffed342f7b25c96d173cc4394effcbb6c7caf966fec4
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.duoya.encorelite-zh
 Name: Encore Lite 汉化补丁
@@ -51,6 +865,8 @@ Size: 17344
 MD5sum: 6759815369d42c9b0018dfd0526885b5
 SHA1: 60ad92ff98486cd3c6018b33176468f17e8999eb
 SHA256: d99786051f09a89acf30d47e06d7187f5f7d7a2e66a98c0ca95f4b48ad8c8a8a
+SHA512: ab7971856ff0f65b391f5a8fa56abbfc70eb4272f53b5564481b0cd84db0dc3eb08ae6f97ff7405d5d17cdd87742f45b270e8298cae9c584c6dfd68ef229468f
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.duoya.encorelite-zh
 Name: Encore Lite 汉化补丁
@@ -68,151 +884,112 @@ Size: 14072
 MD5sum: 0269cc66084cdd00dd464d2d216a150b
 SHA1: 8559b26a7ba56695047d952e73b6db53a9a61da3
 SHA256: 1033252afc065b81fdbc5b51c2a4de5e0964db3fefd99d4893ecdca8ceccc3e8
+SHA512: b0a82ccf20f084459b93eb00288bf2cbbae32a81921d21144878a6cd836ca6f0fb75110e9fa489124c68fb2951a46b4a4d2879e5774b5208fabeb7a416aee954
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.4.14
+Version: 0.6.9
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
-Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 17185
-Filename: debs/dev.px86.encore-lite_0.4.14_arm64.deb
-Size: 2882120
-MD5sum: 4e2ca598a912965dd7c0b5a92fe4a36f
-SHA1: 61a1195037d6c82cb40f32e7b498de5cbaf33e35
-SHA256: 3b08741918a9c1a350463ebd373e41cba2c170569f13345d90932fb1d5af7b9b
+Installed-Size: 84574
+Filename: debs/dev.px86.encore-lite_0.6.9_arm64.deb
+Size: 10605908
+MD5sum: 8e5f1c671e86e6066ce4387fbfded868
+SHA1: 3937f117aceeb7b2d7d37cb2b88199bfeb3a992b
+SHA256: c0743c684e878d98e58ea0a0ce28cab95ea25846aa0ae942a0e8730f275c55f9
+SHA512: 4d98dd556342f4f29e178cadbdbc38e520019e61778d4840d86525f49855b21f0478a8fffb87e88aa23b10457c4dbf270ee3f603907222fc8dd3ac46a53341a9
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.4.14
+Version: 0.6.9
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
-Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 17185
-Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64e.deb
-Size: 2875572
-MD5sum: c60f30d10fc1e75c3617712593790c02
-SHA1: 392e62332c3ba3495ea284e03a9f9c5de2e6cb87
-SHA256: 25afc191f5e2bfe3e628ec8eed9b036b6e9e8aea9b7d9ff5c7747c70f66d36a3
+Installed-Size: 84575
+Filename: debs/dev.px86.encore-lite_0.6.9_arm64e.deb
+Size: 10600376
+MD5sum: a2a502bc85ad24fbd36ebbfb889c729a
+SHA1: d29997a1736c809176b780f2c830e170a33da52a
+SHA256: 755f9ebaa64c1f13ceb139191c9fe5555f929d1155038722307a9c3f42f5c939
+SHA512: bc1bb91a7c3097b66c4cf20f6efd306bef74f1307a64819ed06cd001875856c3a0aeb72c444503afb90927a2969e628a368233d5d85bc2b9245f96a47bef0217
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
-Package: dev.px86.encore-lite
-Name: Encore Lite
-Version: 0.5.1
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 2376
+Filename: debs/global-watermark-lite_roothide.deb
+Size: 465540
+MD5sum: 441518bae2f9f726ca022933c014c58b
+SHA1: 40ee08c65878a95e9de4f800c02d8bfafe32eb57
+SHA256: 11e7c865d10991f04caba84f003a29768732916d120233130224c3de804d7de6
+SHA512: 4ca6d50e6a4c6e84bc3628ca9bef393c8f3e575469290863684a0dbc38cbbf19f7fe9ae30b7499f6e53fa232004cdc421f9664e65ba38332fd596980123ceaed
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
 Architecture: iphoneos-arm64
-Section: Tweaks
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Installed-Size: 42858
-Filename: debs/dev.px86.encore-lite_0.5.1_arm64.deb
-Size: 4823872
-MD5sum: 266f65f95c6955bdbd7b21ae639dda85
-SHA1: f0243b174cd771273bdebdd473bb9874a70b57c8
-SHA256: ee4d726320186e34a965d712fd44af00e4217dbac1963acd6185fc55ae236651
+Version: 1.0.0
+Installed-Size: 2392
+Filename: debs/global-watermark-lite_rootless.deb
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+SHA512: fb1b7252ca0a96d4db459c0d3077d5fc933a3c58f1def1b7e2efdf4200a0dbad08d03f092b0003ad7ff80d80cf9e46f5e7da23ac4b84bc3140a971dc0d3956f6
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
-Package: dev.px86.encore-lite
-Name: Encore Lite
-Version: 0.5.1
+Package: xiaocai.luping.roothide
+Name: Pulse-roothide
+Description: 基于花瓣录屏，增加设置项可自定义素材 GIF PNG JPG，新增悬浮球位置记忆
+Maintainer: 小菜
+Author: 小菜
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), mobilesubstrate
 Architecture: iphoneos-arm64e
-Section: Tweaks
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Installed-Size: 42859
-Filename: debs/dev.px86.encore-lite_0.5.1_arm64e.deb
-Size: 4824352
-MD5sum: 36f40c8cb51a45b57046760a3a206b37
-SHA1: bfdf20b03c765c6d7dfa5b43259f14b189019ae2
-SHA256: b14f07b3afde196beaf0bb6598d7526e047a771dcacb7084aa38761878cfa73f
-
-Package: dev.px86.encore-lite
-Name: Encore Lite
-Version: 0.5.2
-Architecture: iphoneos-arm64
-Section: Tweaks
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Installed-Size: 42850
-Filename: debs/dev.px86.encore-lite_0.5.2_arm64.deb
-Size: 4815728
-MD5sum: bb4e8b8230d246b44ee7e9c4822e4a93
-SHA1: e592320ed99315be32388e62df1f48556e2f5385
-SHA256: 06d655ed0170665606e9b8fab6279e82921534b228720cbfed2eb5f991091021
-
-Package: dev.px86.encore-lite
-Name: Encore Lite
-Version: 0.5.2
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Installed-Size: 42850
-Filename: debs/dev.px86.encore-lite_0.5.2_arm64e.deb
-Size: 4817644
-MD5sum: 89d5357d927f4546cf810736080c228c
-SHA1: 302001a881fa1b2dc093848e3d51de1d7c0297e1
-SHA256: 2a87ec2b8de5bedbd370f6032a6a800ced5fe31c67f945da86c04566d33c9ed7
-
-Package: org.coolstar.sileo
-Name: Sileo
-Version: 2.5.1-15
-Author: Amy While <me@anamy.gay>
-Maintainer: Amy While <me@anamy.gay>
-Description: A modern APT package manager frontend
-Architecture: iphoneos-arm64e
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Section: Packaging
-Icon: https://getsileo.app/img/icon.png
-SileoDepiction: https://featuredpage.getsileo.app/depiction.json
-Filename: debs/Sileo_2.5.1-15_iphoneos-arm64e.deb
-Size: 3064128
-MD5sum: ddc85f9a52feb99fb9b3e09773f8512d
-SHA1: b7f3dc2984bd3ff68302bf82d955288997363a33
-SHA256: ffb9cd236b6aca7020a791fbc4efd40f9d7ead179d25db67711368e07094a67f
+Version: 1.0.8
+Installed-Size: 744
+Filename: debs/xiaocai.luping.roothide_1.0.8_iphoneos-arm64e.deb
+Size: 489636
+MD5sum: e316988ba5cd9ab17390e43e6b8e4139
+SHA1: 349f035383926e34ac38be0d66630a6755cddfdd
+SHA256: 53bdfac9e7d56baebabd16d9aa11bb905b201fd6233f683ea5bfdbb9628f6175
+SHA512: 6c99242e99ba43d67550f035b9f14e3890ecaaba47d739776d8acd920e3a88069160bfac82293dde0107e26229cf6ac7699e810d3e1d453c2a7c44e541c68f82
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: xyz.cypwn.k2gecamen
 Maintainer: CyPwn
@@ -230,4 +1007,5 @@ Size: 3773476
 MD5sum: 0c13cbfda54807b882982a5336767029
 SHA1: 0bb3911309fea771af54ce13e6b9e93cd56ee850
 SHA256: 224466e42f40ee0e1e97c62254f3a99a576df0ff256a279defcb6ce524a6bd1a
+SHA512: 1721fa522adacb69c751ab1307c8419dbe9e15fee26088aa732d3f2aceeb0e8a4e79766231643f44983f12bd77ba1a86461dfdacaf9d9471f0aaae5ec733b1c5
 
