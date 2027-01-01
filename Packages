@@ -114,14 +114,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64e
-Version: 0.3.48-2
-Installed-Size: 1516
-Filename: debs/JiBoKeyboard-0.3.48-roothide.deb
-Size: 430532
-MD5sum: 869144380da6782bd90dcbc3d11f0387
-SHA1: 3068750b4f4341c5332dc1bc29674d0f0c08b4f3
-SHA256: 34897c46fb75b634b546f0addbc866ee2e82c87c315636dda6dea0b519761302
-SHA512: da70e49b0f41152f9197bdfee6556b2ff3bdf27ce111dd061b08002bf33664edc32974302b564801993b49c7f9dda72edccf40ffe6273258f8ed26873af5fe04
+Version: 0.3.51-2
+Installed-Size: 1584
+Filename: debs/JiBoKeyboard-0.3.51-roothide.deb
+Size: 432680
+MD5sum: 014ad9d1f878b375db002a0e1e84f9fe
+SHA1: c5ea50315af485260f78889d891c4f7f36ac2718
+SHA256: 3da4f330f6610862a601ca83d76f54ac06110e91c50239200311e1e3e6cf3871
+SHA512: 1633fcba5ddd0134849c750ca70148802e293f9831742cc2f73b450e103d0678daa17c946a4f6c5731363ec2382eea4402bcc7f9fa10ef26d6a58362b159bef3
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jibo.jibokeyboard
@@ -132,14 +132,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64
-Version: 0.3.48-1
-Installed-Size: 1516
-Filename: debs/JiBoKeyboard-0.3.48-rootless.deb
-Size: 430632
-MD5sum: bfe86732054607ce3d41224b608af18d
-SHA1: b751280abd9b7d2b0e5d00f5ca70f2c8d61d3221
-SHA256: 811ef39565b196e81e5b2f2d5b8195b5cc0820e29bb243622f780df65574d8ab
-SHA512: 6157501d57b087220f742c17220fe82b89250c48a383b3d178a3d948434aac66e273fd0c98200d65957e9e62c0e7b1aa963550018e26f45547db613c3ddbf08b
+Version: 0.3.51-1
+Installed-Size: 1584
+Filename: debs/JiBoKeyboard-0.3.51-rootless.deb
+Size: 432788
+MD5sum: af3bcca019101cb54bdf2c8c6e27dadd
+SHA1: 0eacdd1c40c857949471f49bc9e80c1bcc936ef6
+SHA256: 52656658f9c644671b652278e7dba529ce79be6cbf18d0c2b3d6e14579ce26e6
+SHA512: f93c14b6c00ec163ede92676cc978601c39a5c43427cd05da58a8e846509fd5a87c73f1010c1cce5d40c6ab84588125a07ad697890db134adbee856d6738e248
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.thermal120
@@ -325,67 +325,63 @@ SHA512: 808623b0eb50fcb07442ebe7413500b9c8f41f7d7d7f236725924b57c08ec23e6d0742fa
 Package: com.jiboteng.quick
 Name: 季伯快捷
 Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
- 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
- 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
- 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
- 可指定在某些应用（默认相机）里自动隐藏短柄。
- 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
- 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
- 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
- 触感反馈（面板展开、选中、长按）可在设置里开关。
- 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
- 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
- 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
- 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
- 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
- 面板支持居中显示（横屏 / iPad 更合适）。
+ 季伯快捷：屏幕边缘一根短柄，点开是贴边快捷面板，点哪个执行哪个。
+ 【面板动作】扫一扫 / 付款码 / 收款码 / 乘车码 / 剪贴板 / 截屏 / 长截图 / 手电 / 录屏 / 静音 / 蜂窝 4G·5G / 结束进程 / 注销；
+ 动作正在生效时（手电开着、已静音、正在录屏）对应行亮起小圆点，长按截屏进区域截屏、长按剪贴板清空历史。
+ 【两套排序】动作和 App 分两张表各自拖动排序，互不挤在一起。
+ 【面板双排】左列动作、右列 App 并排显示，翻页只翻动作列；关掉仍是单列翻页；
+ 每页行数按屏幕高度自动算，面板不会顶出屏幕、底部行点得到。
+ 【10 个自定义槽】绑任意 App、bundle id、URL 或快捷指令；点一下全屏打开，长按把 App 浮成小窗（可拖动、可拖角缩放，再长按关掉）。
+ 【浮窗全屏秒开】点全屏先盖当帧画面、后台单通道启动，点下去立刻出画面不卡。
+ 【分屏】点「分屏」先留当前 App 在上半，再弹 App 网格选下半拼起来；面板里的「结束进程」一把收窗并杀进程，和季伯分屏同一套。
+ 【剪贴板历史】只记纯文本与链接，左滑固定或删除，标注来源 App。
+ 【其它】整套配置导出成文本再导入还原、面板居中（横屏 / iPad 更合适）、行高与短柄长度滑条、触感反馈开关；
+ 短柄点按呼出、长按换边、上下拖动调位置，可指定在某些应用（默认相机）里自动隐藏。
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
 Maintainer: 季伯腾
 Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
 Architecture: iphoneos-arm64e
-Version: 1.3.115
-Installed-Size: 3512
-Filename: debs/JiboQuick_1.3.115_roothide.deb
-Size: 1457250
-MD5sum: 00b7fa1234606b4775a369f6a00ef0ee
-SHA1: 184efda386c0f6a78bcaa822b5c221d60b348393
-SHA256: f3e068d717d28ea2f88e0a06f99b3389d09d434e6d4751e739d88616558ac0db
-SHA512: a22f741810429e4b462d6ade5e1553920ebbc8376aa02f48471a9dcd3b7d3c26f336cc966944ae099efea0ffaa0a41ac6fc51057e0f0e3821e701d4c7109cec0
+Version: 1.3.124
+Installed-Size: 3688
+Filename: debs/JiboQuick_1.3.124_roothide.deb
+Size: 1514754
+MD5sum: c2efbc1c2eb12502f7ed45d0ad3f09a8
+SHA1: ad769681aa630a7648789e7c18339cc652e220f8
+SHA256: cd660dbee574b3457c67f95ce87ede5a351bbc19fa7adc00b2073bba2b3e06c6
+SHA512: 733cfd0efd216e1804cb66a0262387cda7d7709110e0b56bb64075956090d54a56fe20623d36cfb67de046a0bc2931c4a34498dee69b2e7bc79b120c3caeac1e
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.quick
 Name: 季伯快捷
 Description: 此为赞助插件，不定时加功能，进群找群主购买激活码；2026-12-25 起定价五块，已购买的不会涨价，会持续更新维护。
- 季伯快捷 —— 屏幕边缘一根短柄，点开是贴边的快捷面板：
- 扫一扫 / 付款码 / 乘车码 / 剪贴板 / 截屏 / 手电 / 录屏 / 静音，一列点哪个执行哪个。
- 短柄点按呼出，长按换边，上下拖动调位置，重启后仍记得；
- 可指定在某些应用（默认相机）里自动隐藏短柄。
- 剪贴板历史常驻记录纯文本与链接，左滑可固定或删除。
- 面板会显示动作状态：手电开着、已静音、正在录屏时，对应那行亮起小圆点。
- 长按「截屏」直接进区域截屏，长按「剪贴板」一键清空历史。
- 触感反馈（面板展开、选中、长按）可在设置里开关。
- 行高、短柄长度都是滑动条，数值就是实际生效尺寸。
- 面板可加五个自定义槽位，绑任意 App、bundle id 或 URL / 快捷指令。
- 自定义槽位点一下全屏打开，长按把 App 浮成悬浮小窗（可拖动、可拖角缩放、再长按关掉）。
- 面板里可放「注销」：一点即注销，插件按新配置重载；桌面进程不退出、App 不关。
- 剪贴板历史标注来源 App；整套配置可导出成一段文本、再导入还原。
- 面板支持居中显示（横屏 / iPad 更合适）。
+ 季伯快捷：屏幕边缘一根短柄，点开是贴边快捷面板，点哪个执行哪个。
+ 【面板动作】扫一扫 / 付款码 / 收款码 / 乘车码 / 剪贴板 / 截屏 / 长截图 / 手电 / 录屏 / 静音 / 蜂窝 4G·5G / 结束进程 / 注销；
+ 动作正在生效时（手电开着、已静音、正在录屏）对应行亮起小圆点，长按截屏进区域截屏、长按剪贴板清空历史。
+ 【两套排序】动作和 App 分两张表各自拖动排序，互不挤在一起。
+ 【面板双排】左列动作、右列 App 并排显示，翻页只翻动作列；关掉仍是单列翻页；
+ 每页行数按屏幕高度自动算，面板不会顶出屏幕、底部行点得到。
+ 【10 个自定义槽】绑任意 App、bundle id、URL 或快捷指令；点一下全屏打开，长按把 App 浮成小窗（可拖动、可拖角缩放，再长按关掉）。
+ 【浮窗全屏秒开】点全屏先盖当帧画面、后台单通道启动，点下去立刻出画面不卡。
+ 【分屏】点「分屏」先留当前 App 在上半，再弹 App 网格选下半拼起来；面板里的「结束进程」一把收窗并杀进程，和季伯分屏同一套。
+ 【剪贴板历史】只记纯文本与链接，左滑固定或删除，标注来源 App。
+ 【其它】整套配置导出成文本再导入还原、面板居中（横屏 / iPad 更合适）、行高与短柄长度滑条、触感反馈开关；
+ 短柄点按呼出、长按换边、上下拖动调位置，可指定在某些应用（默认相机）里自动隐藏。
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）/ 隐根（roothide）双包可选。
 Maintainer: 季伯腾
 Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
 Architecture: iphoneos-arm64
-Version: 1.3.115
-Installed-Size: 3512
-Filename: debs/JiboQuick_1.3.115_rootless.deb
-Size: 1457484
-MD5sum: 218ff118a5d22377f00314cf545b9a4d
-SHA1: b96d900c381f77208a682b279534616f3fb6f48a
-SHA256: 55d8546af235b953070ced5d7458be457905956ded5939b9ddc1bff0c880198e
-SHA512: 38199edd8b6b8cd7f5ef973341a999a714318a8a9466a7f36b1409925e09e1a1f4baed5ef5d4ae0c5e19e3e09f0fb33148f4d62139fe4a73dd31eb50600917a1
+Version: 1.3.124
+Installed-Size: 3688
+Filename: debs/JiboQuick_1.3.124_rootless.deb
+Size: 1514924
+MD5sum: 6e5f87ea447e9a64e2aa12df8994230a
+SHA1: 7202cbf536d8302e422e895f31656487109282c3
+SHA256: aef5ec7d141b3f9c2e31c7cc6982e37b308b4b6f91011fcf7209f7c5d70fd27c
+SHA512: 68c4fb8791318305957d65a5536d743873da39ab6a0f8f89253229901cdf953528182f3e123f8bc47ebe421d6d6cddb399c27cb12a24346aaaa0623e64081f00
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: local.jibo.sensor
