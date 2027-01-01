@@ -6,14 +6,14 @@ Maintainer: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Architecture: iphoneos-arm64e
-Version: 0.4.44
-Installed-Size: 692
-Filename: debs/BorderMarquee-0.4.44-roothide.deb
-Size: 162160
-MD5sum: 922f5ceb6cf8825252d476c0aa34e624
-SHA1: aebf3fcc70b5febd2e4310d36f9a42ccbf7238f0
-SHA256: 4343811509d088bda07b861d23f6ee28f2644da0ce358b0c5985a97196f47c84
-SHA512: dd6fa63a301f30575dcc8f18f2b4ca33de506e470f4bde5ec29f471f2b2acf628b1f2cea4afebe8db98f7d99ed32832a9094272e3beae64292ee7c9a8a2b38a0
+Version: 0.4.47
+Installed-Size: 696
+Filename: debs/BorderMarquee-0.4.47-roothide.deb
+Size: 168176
+MD5sum: 69fb27175dd3ac4e7e9f83729cbb5ddb
+SHA1: c500baafe7f91066d4c01d199744f40cdb09aa45
+SHA256: 2e2079ce6f6c7a48fb24ace33474798f5c0c90726909054b49d497dbaa272c55
+SHA512: 8de50828acca9558f1ed3c02b4e452d6cb7da6032fd9618b025c13fa2cc1b13d86b1dfd8caf50b4b4c2c469e299460177913906d14c4b97ab9fa2a60fa68ec01
 
 Package: com.jiboteng.bordermarquee
 Name: 季伯灯
@@ -23,14 +23,14 @@ Maintainer: 季伯腾
 Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
 Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调，几何直接跟随系统灵动岛真实尺寸：录屏/听歌时自动换一套你自己设定的活动态参数：大小 70–200%、间隙 0–40pt、左右 ±40pt、上下 ±10pt，环在岛两侧同步加长）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源与运行自检面板（含录屏/听歌识别状态）；可与季伯快捷联动（那边面板展开时亮一圈）；已修复部分机型灯带被挂到系统辅助窗口、开了看不见的问题。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
 Architecture: iphoneos-arm64
-Version: 0.4.44
-Installed-Size: 692
-Filename: debs/BorderMarquee-0.4.44-rootless.deb
-Size: 162228
-MD5sum: 5322836bc87a2d240862077f5c8f39b8
-SHA1: 01d88179df16493281eb0f5b001a0570b5fe7454
-SHA256: 594a86afb47967891b4cf85b4b5b0b8efae4cece127d21b244d1afc951b7eb32
-SHA512: 552e3562bc97670a866a2b7fd514f984c3f88bbf6e457d28bb2311f52ee3d230b8a8e876e9cb5ba6f8b3d1a8c3283ef470f924e7b2aa6d12062a97b2225fd08d
+Version: 0.4.47
+Installed-Size: 696
+Filename: debs/BorderMarquee-0.4.47-rootless.deb
+Size: 168284
+MD5sum: bd7f7f63f890e9089860cb4c07abcd6d
+SHA1: 21808c2d18681d7a5c3403303598f4bb94cef51f
+SHA256: aab69bf5b3f6c4f90096019e5f610cf508691077a392eaa1f7f8a8184143e912
+SHA512: 4e25131e8759dc5721e7c89d0a1a88666d5237bde1fe65d1a6eeeebf6af660822f41f2ddbf0f30d42afd5d2c409b6f884e00de2fde380979096164aeb8401699
 
 Package: com.jiboteng.islandpika
 Name: 灵动岛宠物
@@ -104,42 +104,6 @@ MD5sum: 170aa16953ac9b688a508210d618c44e
 SHA1: 93f4d1cf0a133bf7f9d6176f8a0d3c7a3c26eb00
 SHA256: 10b3804e60ab6a63b943a2723098ced72e3abdf53af3db36b31067ee9cc42622
 SHA512: 1fde889e1794d9d15f70f475a12081b771b0f9837f4cb1bf4ca86ec73316e4810b8d66c8ef0002eb16f147437fd543c3dfb3d5e23f83b3433585bc3751ea9570
-Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
-
-Package: com.jibo.jibokeyboard
-Name: 季伯键盘
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
-Architecture: iphoneos-arm64e
-Version: 0.3.42-2
-Installed-Size: 1448
-Filename: debs/JiBoKeyboard-0.3.42-roothide.deb
-Size: 413476
-MD5sum: 0bf2896bd1d3ac7ce7f951fe2f92c1e1
-SHA1: d54fbbb6fb1e6f533f3bc8d4ff74c342ea6357ad
-SHA256: 22a5a032a3f9eb1aec7332d8b2670764719989733dd82671ee409dce8eef5969
-SHA512: b9699cb23f767a986a8a88749e605ff4c544f3cd19ab25f9f683ff1118fd98029ad89fcedb3b47d23244396641783518dfb3eabb5d3cf370dcc46c40252a4869
-Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
-
-Package: com.jibo.jibokeyboard
-Name: 季伯键盘
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
-Architecture: iphoneos-arm64
-Version: 0.3.42-1
-Installed-Size: 1448
-Filename: debs/JiBoKeyboard-0.3.42-rootless.deb
-Size: 413586
-MD5sum: 85b071c6b2ebf99e27a8e7e1da981960
-SHA1: de6bf6f6fdc6bdda6348759fdcc02f5aa6ac7c2a
-SHA256: ec7c61343e94be61ee28835d272e8e703e0c0cad74064a41c7488d0d5c9108c5
-SHA512: 4b6a76363b105b065e127a44a7d2a5e612f0f11175b19f960391bfabedf4a3ad5e7a695b04a86d1e562028aea3ee39ff201439bfcc409e1be5e1e52b875e53fa
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.thermal120
@@ -506,14 +470,14 @@ Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Architecture: iphoneos-arm64e
-Version: 1.0.2
-Installed-Size: 1876
-Filename: debs/JiboSplit-1.0.2-test-roothide.deb
-Size: 483584
-MD5sum: df7537aabf5c967cd90db8ce86845f70
-SHA1: 90dffb7c45788fafd5a1b27d019f2ee6e7797131
-SHA256: ff6929bab48c580cfd85e60fcdcc18652d2fa6947f85df7e24a852842f3c51d8
-SHA512: 687b3182b8129e308db538a145083c1ec1fd017cd475038d610803d34b1b254d10e38498bdb6ae9b88a871a787c4b30aedb39022c2050729fd0ecf1e2c653f4e
+Version: 1.0.8
+Installed-Size: 1956
+Filename: debs/JiboSplit-1.0.8-test-roothide.deb
+Size: 502130
+MD5sum: 71831032e955bfb70fea06929b98d7dc
+SHA1: 946533cebd8086e26ba3b99ad3b5bde38443e726
+SHA256: 3d2baa358d38ed0778672dc988abf7664d946fa2449e115f3c38da77555626ca
+SHA512: d6b76128e8f722162d2741d02fc0f3fa95c4390760b93839e847f7057b06df3635a36f109771442caadff9a19d550fdacffbe4e2ba4d178d0eb44069b8fb5357
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.split
@@ -524,14 +488,14 @@ Author: 季伯腾
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
 Architecture: iphoneos-arm64
-Version: 1.0.2
-Installed-Size: 1612
-Filename: debs/JiboSplit-1.0.2-test-rootless.deb
-Size: 482570
-MD5sum: c0d86580300d8d1d35c15248908dad7e
-SHA1: 00be23ad87c73368f929a12915fa95163ddad63d
-SHA256: ef2524e913a16d4b7407fef33e2d3e291ac7411397cc699fbd963b122bc5bcd2
-SHA512: a6a763b5da0230d71c1a36666f2f3f5f6bc4d60695135e20b156a91e5659b1ff5f30d33bdfc0ca5f938b1afac36cede04ea777e9d468c76a81bf4d1cbaaf337a
+Version: 1.0.8
+Installed-Size: 1692
+Filename: debs/JiboSplit-1.0.8-test-rootless.deb
+Size: 502138
+MD5sum: 45730967829e6700337b8e479add50b7
+SHA1: 2874bc753ebc65ed1542202533960ab566aece2a
+SHA256: 192fbe005f2c0a7b0c37f521df900713fab488ecf73b16a69b1e4ddbe27fb6d4
+SHA512: 0df6cb9aefdfd194822c602496ec53aa995dfdc891314a49604521dfa4d622aa3b0f6b6725f861e34e1c9e54ab903c3c5abbdf04ed181f343a62e7915c7c81f4
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: local.jibo.batteryicon
@@ -733,16 +697,17 @@ Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动�
  外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
  其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
  2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.2：修带灵动岛机型「点岛有时候呼不出来」——拦截窗口改挂进系统岛所在场景、层级抬到弹窗级，岛热区默认宽度对齐真机岛体；窗口不再因任意场景失活被拆，2 秒复查自动校正场景与层级。
  适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
 Architecture: iphoneos-arm64e
-Version: 2.4.1
-Installed-Size: 2044
-Filename: debs/WeatherClock-2.4.1-test-roothide.deb
-Size: 314484
-MD5sum: 3be950429037f47a46a4cc98318d4c36
-SHA1: 46101e0ea51e226aed350bc0da512446b8b7ff8d
-SHA256: b4e192a76bf274c62134e8ff82979f14d246553a8b508bf81e710797f183bf55
-SHA512: c651527504136cc166e326b0602d4545a55ad607fd70da7429983956ad9cd076cc3e26c8e4e8024510175baeb5602ad851156d6a24fea3f53ca95d9cd44398b7
+Version: 2.4.2
+Installed-Size: 2080
+Filename: debs/WeatherClock-2.4.2-test-roothide.deb
+Size: 318548
+MD5sum: f62adba502493e223e18764e1e8a50e4
+SHA1: bf78b07e822dee2ee17588aef3fb9e5f61ebef58
+SHA256: 5f40abef8588d28e973f7fffb0643cd839daa8db3197128a5d4914a572abacd3
+SHA512: 20ab13f5ef9e7137744a8f4ab5365ec8991170b08893fa5514d20b3c6fabdb96c77b1a663d61cea3129a5d6c0cfb281def2fbb4e254f86c4a79c87a7faf59d5d
 
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
@@ -758,16 +723,17 @@ Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动�
  外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
  其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
  2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 2.4.2：修带灵动岛机型「点岛有时候呼不出来」——拦截窗口改挂进系统岛所在场景、层级抬到弹窗级，岛热区默认宽度对齐真机岛体；窗口不再因任意场景失活被拆，2 秒复查自动校正场景与层级。
  适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
 Architecture: iphoneos-arm64
-Version: 2.4.1
-Installed-Size: 2044
-Filename: debs/WeatherClock-2.4.1-test-rootless.deb
-Size: 315500
-MD5sum: 1acac55c66f4e434459dc7b1a20f1be2
-SHA1: ed24befe55ef369f51bdc4f7b55b2ccf17d3a292
-SHA256: 015930ffaacc49dcea07df8ca044d920bba9dde9982745a59d44c7ba18339d8b
-SHA512: 614b3c10cefbfda70aac815eaf4ea3ae6785802ae4f83de9f92bb38aa6e0064139dd74efd0431b21bd57bcff246319ec7fa5c80df070e0c8a9a85dac2252a1ae
+Version: 2.4.2
+Installed-Size: 2080
+Filename: debs/WeatherClock-2.4.2-test-rootless.deb
+Size: 319640
+MD5sum: 84de1e6b179a0925fa04829d708d1b78
+SHA1: 0d1ef7bdd5d39ff75b1f3351ac20678794d1c27c
+SHA256: 4daae864edbf34675684abe6c55cfc25a666fb33a2ca9da2e62d4ef0e4d6d232
+SHA512: c4184f2ba3f974300291c275e7193c81501ad42499c29895446be9d64370cc19347a0e8b62b072c98da64bb93bd70a6bb9d5c862f2eabac28b2d9122b3837d9d
 
 Package: ai.akemi.appsyncunified
 Maintainer: CyPwn

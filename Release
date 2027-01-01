@@ -1,26 +1,29 @@
-Origin: xiaohuoche1
-Label: xiaohuoche1
+Origin: 季伯
+Label: 季伯
 Suite: stable
 Version: 1.0
-Codename: ios
+Codename: jibo
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: xiaohuoche1 APT Repository
-NotAutomatic: No
-Date: Mon, 28 Dec 2026 12:17:08 +0800
-
+Description: 季伯的插件与主题仓库
+Date: Fri, 01 Jan 2027 10:52:41 UTC
 MD5Sum:
- 8458dd7905f1e63455bc40ad2d07a16a 10530 Packages
- a11b3f0160d1cf8a644f757a53b88ab6 3565 Packages.gz
+ 57ed75b66cc9c87e8bd457c52fe9583f            58575 Packages
+ 5b192ce2d4b527ea88ea10da4134c908            18801 Packages.gz
+ 216932a0fc0ab4375a097098854f6d63            17223 Packages.bz2
+ 8e326681970c7d6d599b4300dfa78e02            16280 Packages.xz
 SHA1:
- d9f4de74a720f7cb11009767d9d7745a7db923c4 10530 Packages
- 03133b25d6ff10a225e2f23644217187010002f5 3565 Packages.gz
+ 8dabfb8107a9103f75697c3cce75f4c0de7d3a99            58575 Packages
+ 28fbb3d99840474e162fc51688a7b2db3f50b95b            18801 Packages.gz
+ 95fe3da7c50f901eb3b28193a500e4ec1c3e71dc            17223 Packages.bz2
+ 1f77042912e63d0f8f3afc013c02d6470c1c2a6f            16280 Packages.xz
 SHA256:
- fbf94f75f4070822dcb69ec0c23cd221d22dc495bf0fcc929da580fbf08e66b2 10530 Packages
- 9d5eeac94be5844b272f7a83a133c0a5681a4260c3482a46574c2decf1598472 3565 Packages.gz
-MD5Sum:
- 2603c1dbd228ee5c7f1a550bb449328d 3796 Packages.bz2
-SHA1:
- cc3afb55e2be87c7dbab4f466a50b9ab4bd7779d 3796 Packages.bz2
-SHA256:
- 02c50cedbdd74cca5dae98d069912711789a84682285601434c95653bac14c77 3796 Packages.bz2
+ 4480ece2af1e823a0923f47ecbda8266ddfc9eb9b5991f36a066519b95908b97            58575 Packages
+ 7c640f3ed1b51cad3964ba75715129611d67b530bc88b9d9f1cc7dd21484c9a9            18801 Packages.gz
+ 089748f9c0447e0f6d6f9d60dcdd66ff66846ab6eb7db3841c9bc1d1d2f34f6f            17223 Packages.bz2
+ fd9f5d1332af2789b92e50eb9aaa6884cc7e0752cca2548c6b6126feca5238be            16280 Packages.xz
+SHA512:
+ f6f5ff8aabfdba2d96c780d8d861bcb11b769934740e4b2745041d859376cd39b1fd2dad3c8d2dc148cbb258b9d21f9856f57c7bd672fd321c9e8487b0d1c66b            58575 Packages
+ ff05ded587f89a7eb6716bdd0e2a8f261c88b3bde9be138b71a0c11d15944c8b5f0bfea1a9ff596b45b35835518defc2844fc8faebab66208a8757b9ce1048d1            18801 Packages.gz
+ b756e24ea0cec4569a03a3771b9bc02458da18e838ed623e37a89a324e95d846a77992001bbd063ec8947db43d94fb1f06887a56df0b4bda17a8a7ff4f8f8c62            17223 Packages.bz2
+ 76720d2be8881c77ba8e27be1df303bef633757b4b8bd90002226f0d7d543a58d44b464b395b76d68b1c15be762df1e903a9fe6498f27d7c60a63e9090f389b1            16280 Packages.xz
