@@ -106,6 +106,42 @@ SHA256: 10b3804e60ab6a63b943a2723098ced72e3abdf53af3db36b31067ee9cc42622
 SHA512: 1fde889e1794d9d15f70f475a12081b771b0f9837f4cb1bf4ca86ec73316e4810b8d66c8ef0002eb16f147437fd543c3dfb3d5e23f83b3433585bc3751ea9570
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
+Package: com.jibo.jibokeyboard
+Name: 季伯键盘
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Architecture: iphoneos-arm64e
+Version: 0.3.48-2
+Installed-Size: 1516
+Filename: debs/JiBoKeyboard-0.3.48-roothide.deb
+Size: 430532
+MD5sum: 869144380da6782bd90dcbc3d11f0387
+SHA1: 3068750b4f4341c5332dc1bc29674d0f0c08b4f3
+SHA256: 34897c46fb75b634b546f0addbc866ee2e82c87c315636dda6dea0b519761302
+SHA512: da70e49b0f41152f9197bdfee6556b2ff3bdf27ce111dd061b08002bf33664edc32974302b564801993b49c7f9dda72edccf40ffe6273258f8ed26873af5fe04
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
+Package: com.jibo.jibokeyboard
+Name: 季伯键盘
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
+Architecture: iphoneos-arm64
+Version: 0.3.48-1
+Installed-Size: 1516
+Filename: debs/JiBoKeyboard-0.3.48-rootless.deb
+Size: 430632
+MD5sum: bfe86732054607ce3d41224b608af18d
+SHA1: b751280abd9b7d2b0e5d00f5ca70f2c8d61d3221
+SHA256: 811ef39565b196e81e5b2f2d5b8195b5cc0820e29bb243622f780df65574d8ab
+SHA512: 6157501d57b087220f742c17220fe82b89250c48a383b3d178a3d948434aac66e273fd0c98200d65957e9e62c0e7b1aa963550018e26f45547db613c3ddbf08b
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+
 Package: com.jiboteng.thermal120
 Name: 季伯温控/120hz
 Maintainer: 季伯腾
@@ -855,7 +891,7 @@ Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.6.9
+Version: 0.6.13
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -868,18 +904,18 @@ Description: Run App Store apps that need a newer iOS, up to iOS 27.
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 84574
-Filename: debs/dev.px86.encore-lite_0.6.9_arm64.deb
-Size: 10605908
-MD5sum: 8e5f1c671e86e6066ce4387fbfded868
-SHA1: 3937f117aceeb7b2d7d37cb2b88199bfeb3a992b
-SHA256: c0743c684e878d98e58ea0a0ce28cab95ea25846aa0ae942a0e8730f275c55f9
-SHA512: 4d98dd556342f4f29e178cadbdbc38e520019e61778d4840d86525f49855b21f0478a8fffb87e88aa23b10457c4dbf270ee3f603907222fc8dd3ac46a53341a9
+Installed-Size: 86031
+Filename: debs/dev.px86.encore-lite_0.6.13_arm64.deb
+Size: 10992476
+MD5sum: 3982150ba4b2f6b8077a00d6a3ff41a0
+SHA1: 21d9da58e8d7472423d58a83f915086d1338d9a2
+SHA256: 6d52c1611a9f2412d62b4ebedfe309891687b8f8564e3d223203d557c8494189
+SHA512: 492d27d7935f6510b0c92bc71ce73a9aff42574845de2ed1548706e43df04565473bdcb57a32675836e8222de737b6910963fe3f370eaa79f7ef2bed4e0fa726
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.6.9
+Version: 0.6.13
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -892,13 +928,13 @@ Description: Run App Store apps that need a newer iOS, up to iOS 27.
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 84575
-Filename: debs/dev.px86.encore-lite_0.6.9_arm64e.deb
-Size: 10600376
-MD5sum: a2a502bc85ad24fbd36ebbfb889c729a
-SHA1: d29997a1736c809176b780f2c830e170a33da52a
-SHA256: 755f9ebaa64c1f13ceb139191c9fe5555f929d1155038722307a9c3f42f5c939
-SHA512: bc1bb91a7c3097b66c4cf20f6efd306bef74f1307a64819ed06cd001875856c3a0aeb72c444503afb90927a2969e628a368233d5d85bc2b9245f96a47bef0217
+Installed-Size: 86031
+Filename: debs/dev.px86.encore-lite_0.6.13_arm64e.deb
+Size: 10992108
+MD5sum: 201be868a7cf5f2a213d39470138b403
+SHA1: 2d459e8d0ea006735c94e0f453d5224cefeaf4c2
+SHA256: f8f51882dcea74e5174a156f027a8d9f0a17142887279f94dfd79e7cdddbcdda
+SHA512: 87e7f1f70b0dfe2433c3b9f470ef54a25d641dc20e3e8fe261205e004e81c56a468d8e207e67e127423cb871480fa4c2304edf67da2477fc8c03b85f9670d883
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.binglan.snapframe
