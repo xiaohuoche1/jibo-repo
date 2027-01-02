@@ -114,14 +114,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64e
-Version: 0.3.56-2
+Version: 0.3.57-2
 Installed-Size: 1648
-Filename: debs/JiBoKeyboard-0.3.56-roothide.deb
-Size: 444958
-MD5sum: 287a8732516dad27f52422c1429e5bf6
-SHA1: f6eee0d4419cfcf1129723ea1c00212172836ad1
-SHA256: 3d4a06d223b24383e8d3cffece8c7e6fc2984c332504e0632ef9018010d9375c
-SHA512: c25aafa155e9f2f7a582b703fefdd07ee73885fd36a14b045b217c7f221e200d2f53b1807fad3c2cf9ba3d5345e742ecc7fe2e8f7ca1519ab5070e9d3a7a8e35
+Filename: debs/JiBoKeyboard-0.3.57-roothide.deb
+Size: 450628
+MD5sum: 010568039ce3dddfab45cfbea735fdcf
+SHA1: d32268a24d596ab07deba096bb5ff959c9244ed0
+SHA256: c8d6645f671756e0c2beb9eb87def47149a9ceb4728b9fa0efd36d80dc173cdf
+SHA512: 73a0ada138c6d8db257ec784bf251847838648e6a0916a066f4237ab7bd4b93d093c0fd3c4fedc50e1280e2db8b74113875945c07d89a6eadecba23f10f915f3
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jibo.jibokeyboard
@@ -132,14 +132,14 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Description: 系统键盘层增强：任意键盘上方季伯工具条（快捷输入码/打字小宠物/验证码一键填/图片取字/大字表情/草稿保险箱/错别字检查/专用小键盘/手写涂鸦/工具条美化）
 Architecture: iphoneos-arm64
-Version: 0.3.56-1
+Version: 0.3.57-1
 Installed-Size: 1648
-Filename: debs/JiBoKeyboard-0.3.56-rootless.deb
-Size: 445096
-MD5sum: 7fbd42560b134711dcea743476feea69
-SHA1: f925252edc4d262a4656638f161ba677998b8f4b
-SHA256: 5cb84c499b8d737570f744b7d47ef220e1999609f4aaaa5a0849d86e4e8c41f1
-SHA512: 1a7230d7061514f415dece18b38f6724b5cbc52841912b8e74a3f0f48ec4053cd122a5c2ae60b7dcf208e32b8221b72b8181af3a890e886aa44891431150495e
+Filename: debs/JiBoKeyboard-0.3.57-rootless.deb
+Size: 450744
+MD5sum: 7d0ba33c15958d009f70cbc7a64f58bd
+SHA1: 4ba62992aeab98583f3e9bf8ee7d583f29d80f74
+SHA256: fc96a9156e63e83edce0a30129d4c9b9e9e2a34c932c6acd470150f0c7827674
+SHA512: 31728f92dd7ecd99bf7f691399f4f3f9db9491eb272c4dc15eb03eb9a6205d90425e8e8016283786cf8b7b673f00353c72591135a716f48d272adb94ee0473f6
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.thermal120

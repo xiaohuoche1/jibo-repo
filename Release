@@ -6,24 +6,24 @@ Codename: jibo
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 季伯的插件与主题仓库
-Date: Sat, 02 Jan 2027 05:47:22 UTC
+Date: Sat, 02 Jan 2027 10:49:10 UTC
 MD5Sum:
- 98566cf3eec0587b273a07a04b6562c8            61672 Packages
- c79ee523b564fe9da44dccf7c796c925            19742 Packages.gz
- 03f78fa232a262a0a2f1152bbe114645            18102 Packages.bz2
- 06fdc1cf23877feecee6cfc04ca33bb9            17064 Packages.xz
+ 257be219d28260049ca75aa746835a74            61672 Packages
+ cfe196af73b40f56d09b13f9953c9049            19744 Packages.gz
+ e430c49f42d58e749da621cc144a7844            18101 Packages.bz2
+ c1e672a93a18f9f8f8b095062304bd60            17052 Packages.xz
 SHA1:
- 897fcf70dedd37e3436498261722d28ac9a155cd            61672 Packages
- 3fe49012a6d051694c08de2f3959b4b647c4e246            19742 Packages.gz
- f45a250809a50db940ce4393f573b5b3ac85103a            18102 Packages.bz2
- b7b4a6c243d9ec1affe6705bf07cfab6dde35af3            17064 Packages.xz
+ 2a816c07bf0aafa12be0db109ecdea51caa503e6            61672 Packages
+ 736462587065f24989e55fdff585e0c3c182fe1f            19744 Packages.gz
+ 6e321ffb7b67d835d50f898a8d692112040c2df2            18101 Packages.bz2
+ 7ae5e746c003a6195a630ffef50bf154ea0be576            17052 Packages.xz
 SHA256:
- 62d948d2d9854cbdef90e81e236b3b3875e6e7cca39a6ebcd76d2b44f025a368            61672 Packages
- 88677eaf6c598571329e4997070ee1078ad155a0917ff2c85d02b66e003791c3            19742 Packages.gz
- dbcb2ff9e4b1b2144b519a6f7c778b96a9d44b3d74bd9a1b68de3c0028f4756e            18102 Packages.bz2
- 92da4fc4859d7edfef68791bcb3e727a20eb651edf7a0bd94da88a56b33db2dc            17064 Packages.xz
+ 5ed61f45f54d844ce258c4acae33de843dba1d6b4b7132abc9f9433e4f484377            61672 Packages
+ b98f80f756675355dbba7c06634884b856cb518d3c09baafa9142b8f584dfaea            19744 Packages.gz
+ 1f9d7b22d59ca6f364fd3b0a5d143677d80cc630b54cea7c7af87a7c3a93d21e            18101 Packages.bz2
+ af8fc145e6530bada6aa5d052d2bafa5b1db65addbf50a3bb2fc90d35900f4a1            17052 Packages.xz
 SHA512:
- 6c10214c700f7391da2f7fc0948eff8a063f294aba8d49a790b21dba1eb9e93568925c41bdbe0f4a3e95d4e075da32a9838e9524c34d112e540f1a62b695ed60            61672 Packages
- 881697946cfe17aac5a797a1f306e60885947043a0cceb7b9db00cb17bc616f625501fe0213737fbcac0ebc5cdf27ef6a4f6377767ff6d8cbdfb3cba20a62007            19742 Packages.gz
- 87b41f4af77afaac763ff12ba7a2ee8d184d19dcda39fac773cf3ce918cf34eb139757bfd7fb3069d9dcd9069ec212d443cea5e2a81ff87ec3e5877ab8cbc065            18102 Packages.bz2
- c14354733641807d7d2b22681b3aacc2b48e897da0a9668e1d348b34cfca2aee426cd6d95aeab619720142fc75c2c0c3cd8fbaba57bb715b684f02fe7224ea4a            17064 Packages.xz
+ b72f130071fec0fc4238856e57d1d9fa23ab3b84e39231331e7d81cc64055b4cbc5c28d295c8a9b4cc1a88f9be32987ed1ef5b82089bc0bfe0d3916c5eb8f91b            61672 Packages
+ 9046ce1b24aa2df01eca65f5297010d6bde6b37041ecd318ebd38e263508e2b517803a9ebff3d12b5226af6b5944a0c556dbff97cda4e81463e27a8b824e50ff            19744 Packages.gz
+ 5b991276ac77760bf5f4df6676393c54c0bca30dffb5abb1d36e5323b554eef1161123fe44db18330388703261ac9216275494ea85ae022d9f162229b8b8e416            18101 Packages.bz2
+ 0ba5ac1eb5a6144af83b4af6eed3ae6a4a5d31aaf0d69e5f21c9c0c0209de528ee0aa99f215a5028a183d4fe819e0dd5eca721efcc4874998cc7fe2be0d662b5            17052 Packages.xz
