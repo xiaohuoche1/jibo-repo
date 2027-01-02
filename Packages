@@ -824,11 +824,11 @@ Architecture: iphoneos-arm64
 Version: 3.0
 Installed-Size: 6068
 Filename: debs/com.jiboteng.jiboyetai_3.0_iphoneos-arm64.deb
-Size: 1338266
-MD5sum: 2d233e34b20153390eb2104132a964fa
-SHA1: d06b2a82fd9d266d8f917af957254155f7f62162
-SHA256: 1ade0aab547951eacbc034e5db2e60ae9afedca41c9d0a9f445311ee2620504c
-SHA512: a7e31607714d1470a29c783f6188e766904ca37a2f687b7a0b2367cbec4e1dc03886dcf79d4feed7966286c83d19621acbc9eef15f8c0ef9fd47510bc43f6333
+Size: 1332310
+MD5sum: d9b4d0d53616d08685bd49840ef3eeda
+SHA1: 0b9e2c049acd34c096719dbe6f97f8ae799d4f46
+SHA256: 8eaa1681c6b3636d451f7a66da58e28971f9320fe85322ce4827e08ceca9d0d5
+SHA512: ce9a11061ce29ef27c8fd3b4d5df14e68ff336a6e3c554c7517b090546ec3828cf58b42d04fcb9d24b3a3937882e920d2f048ffd45bb45aafbf0ba7624b002e6
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: com.jiboteng.jiboyetai
@@ -846,11 +846,11 @@ Architecture: iphoneos-arm64e
 Version: 3.0
 Installed-Size: 6052
 Filename: debs/com.jiboteng.jiboyetai_3.0_iphoneos-arm64e.deb
-Size: 1333670
-MD5sum: a5297f28efc153b620a0949b634c7a2f
-SHA1: ccae20d1c9578dd73c9586adcde57d8158b2e456
-SHA256: 139db41c27864217ae1208121b84fd655f73a52e38393277439ad024fabd3a56
-SHA512: e7253d362b7bf4320ffa79e1f0d30743b618d4c5b37c9f06c870d6326c6cca1ff1db8d2e6a16447ec2372e5e5c6ef976a50258237a9a206818764c9c5d9c9318
+Size: 1331054
+MD5sum: de7591ef0661d089c4604c6266cb43ce
+SHA1: 836782b5cd6774b783d8f17b5ba243b7fe9d2536
+SHA256: 6578db2b6361d088b4f02b04106ac7017377bd2f748f423b4bf9da26d508d04b
+SHA512: 306b88c2a4a388aca015cb97ecdab80fa6f81b2ceda82de7f7bb873cbd2195e91c2f473662a27f3c0ae08ce33f79770278649f446f45d65fc0363a894a7e27c7
 Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
 
 Package: dev.duoya.encorelite-zh
